@@ -1,0 +1,142 @@
+{
+ "any": [
+  {
+   "id": "vigor",
+   "name": "Vigor",
+   "description": "+12% max HP this run.",
+   "mods": [
+    {
+     "stat": "maxHp",
+     "op": "mul",
+     "value": 0.12
+    }
+   ]
+  },
+  {
+   "id": "fury",
+   "name": "Fury",
+   "description": "+12% damage this run.",
+   "mods": [
+    {
+     "stat": "damage",
+     "op": "mul",
+     "value": 0.12
+    }
+   ]
+  },
+  {
+   "id": "supply",
+   "name": "Supply Drop",
+   "description": "+30 budget per level this run.",
+   "mods": [
+    {
+     "stat": "startBudget",
+     "op": "add",
+     "value": 30
+    }
+   ]
+  },
+  {
+   "id": "cortex",
+   "name": "Extra Gambit Slot",
+   "description": "+1 gambit action slot this run.",
+   "mods": [
+    {
+     "stat": "gambitSlots",
+     "op": "add",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "id": "haste",
+   "name": "Haste",
+   "description": "+8% speed this run.",
+   "mods": [
+    {
+     "stat": "speed",
+     "op": "mul",
+     "value": 0.08
+    }
+   ]
+  }
+ ],
+ "biological": [
+  {
+   "id": "b_regen",
+   "name": "Hyperregeneration",
+   "description": "+2 HP regen/s this run.",
+   "mods": [
+    {
+     "stat": "hpRegen",
+     "op": "add",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "b_spores",
+   "name": "Spore Bloom",
+   "description": "+15% split-on-death chance this run.",
+   "mods": [
+    {
+     "stat": "deathSplitChance",
+     "op": "add",
+     "value": 0.15
+    }
+   ]
+  }
+ ],
+ "adaptable": [
+  {
+   "id": "a_flux",
+   "name": "Flux Genome",
+   "description": "+50% adaptation speed this run.",
+   "mods": [
+    {
+     "stat": "adaptSpeed",
+     "op": "mul",
+     "value": 0.5
+    }
+   ]
+  },
+  {
+   "id": "a_hardened",
+   "name": "Hardened Cells",
+   "description": "+8% all resistances this run.",
+   "mods": [
+    {
+     "stat": "resistAll",
+     "op": "add",
+     "value": 0.08
+    }
+   ]
+  }
+ ],
+ "technological": [
+  {
+   "id": "t_shields",
+   "name": "Shield Overclock",
+   "description": "+30% shield strength this run.",
+   "mods": [
+    {
+     "stat": "shieldStrength",
+     "op": "mul",
+     "value": 0.3
+    }
+   ]
+  },
+  {
+   "id": "t_emp",
+   "name": "Pulse Amplifier",
+   "description": "+1 s EMP duration this run.",
+   "mods": [
+    {
+     "stat": "empDuration",
+     "op": "add",
+     "value": 1
+    }
+   ]
+  }
+ ]
+}

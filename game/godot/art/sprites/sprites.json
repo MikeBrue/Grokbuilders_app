@@ -1,0 +1,40 @@
+{
+ "units": {
+  "swarmling": "res://art/sprites/units/swarmling.png",
+  "brute": "res://art/sprites/units/brute.png",
+  "broodmother": "res://art/sprites/units/broodmother.png",
+  "morph": "res://art/sprites/units/morph.png",
+  "splitter": "res://art/sprites/units/splitter.png",
+  "chimera": "res://art/sprites/units/chimera.png",
+  "drone": "res://art/sprites/units/drone.png",
+  "aegis": "res://art/sprites/units/aegis.png",
+  "disruptor": "res://art/sprites/units/disruptor.png"
+ },
+ "towers": {
+  "gun": "res://art/sprites/towers/gun.png",
+  "flame": "res://art/sprites/towers/flame.png",
+  "tesla": "res://art/sprites/towers/tesla.png",
+  "frost": "res://art/sprites/towers/frost.png",
+  "pulse": "res://art/sprites/towers/pulse.png",
+  "mortar": "res://art/sprites/towers/mortar.png"
+ },
+ "pixelSize": 0.05,
+ "unitFrame": [
+  32,
+  32
+ ],
+ "towerFrame": [
+  40,
+  56
+ ],
+ "frames": 4,
+ "unitAnims": {
+  "idle": 0,
+  "move": 1,
+  "attack": 2
+ },
+ "towerAnims": {
+  "idle": 0,
+  "attack": 1
+ }
+}

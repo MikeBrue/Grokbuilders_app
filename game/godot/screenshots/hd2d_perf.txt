@@ -1,0 +1,6 @@
+Renderer: Forward+ (Vulkan/D3D12/Metal)
+wide battlefield (high): 282.1 ms (3.5 fps), 193 draw calls, 70222 prims
+combat close-up: 289.3 ms (3.5 fps), 126 draw calls, 100365 prims
+quality=low: 121.3 ms (8.2 fps), 192 draw calls, 70215 prims
+quality=medium: 213.8 ms (4.7 fps), 194 draw calls, 70238 prims
+quality=high: 289.1 ms (3.5 fps), 194 draw calls, 70226 prims

@@ -1,0 +1,263 @@
+{
+ "budgetTiers": {
+  "skirmish": {
+   "name": "Skirmish",
+   "defense": 480,
+   "attack": 260,
+   "quota": 6
+  },
+  "standard": {
+   "name": "Standard",
+   "defense": 640,
+   "attack": 380,
+   "quota": 8
+  },
+  "siege": {
+   "name": "Siege",
+   "defense": 760,
+   "attack": 520,
+   "quota": 10
+  }
+ },
+ "ranks": [
+  {
+   "rank": 1,
+   "xp": 0,
+   "archetypes": [
+    "gun",
+    "flame",
+    "tesla",
+    "frost"
+   ],
+   "maxTier": 2,
+   "label": "Sentry"
+  },
+  {
+   "rank": 2,
+   "xp": 40,
+   "archetypes": [
+    "pulse"
+   ],
+   "maxTier": 3,
+   "label": "Warden"
+  },
+  {
+   "rank": 3,
+   "xp": 120,
+   "archetypes": [
+    "mortar"
+   ],
+   "maxTier": 3,
+   "label": "Castellan"
+  }
+ ],
+ "minTestSwarms": 2,
+ "normalizedSlots": 6,
+ "libraryMax": 24,
+ "raceWeights": {
+  "biological": {
+   "flame": 3,
+   "tesla": 2.5,
+   "mortar": 2,
+   "gun": 1,
+   "frost": 1,
+   "pulse": 0.3
+  },
+  "adaptable": {
+   "gun": 1.5,
+   "flame": 1.5,
+   "tesla": 1.5,
+   "frost": 1.2,
+   "mortar": 1.2,
+   "pulse": 0.8
+  },
+  "technological": {
+   "tesla": 3,
+   "pulse": 2.5,
+   "gun": 1.2,
+   "frost": 1,
+   "mortar": 1,
+   "flame": 0.6
+  }
+ },
+ "pathPick": {
+  "gun": {
+   "biological": "a",
+   "adaptable": "b",
+   "technological": "b"
+  },
+  "flame": {
+   "biological": "a",
+   "adaptable": "a",
+   "technological": "a"
+  },
+  "tesla": {
+   "biological": "a",
+   "adaptable": "b",
+   "technological": "b"
+  },
+  "frost": {
+   "biological": "a",
+   "adaptable": "a",
+   "technological": "b"
+  },
+  "pulse": {
+   "biological": "b",
+   "adaptable": "b",
+   "technological": "a"
+  },
+  "mortar": {
+   "biological": "a",
+   "adaptable": "b",
+   "technological": "b"
+  }
+ },
+ "sampleSwarms": [
+  {
+   "id": "sample-bio-rush",
+   "name": "Bio: Swarmling Rush",
+   "race": "biological",
+   "roster": [
+    "brute",
+    "brute",
+    "brute",
+    "brute",
+    "brute",
+    "brute",
+    "swarmling",
+    "swarmling",
+    "swarmling",
+    "swarmling",
+    "swarmling",
+    "swarmling",
+    "swarmling",
+    "swarmling",
+    "swarmling",
+    "swarmling",
+    "swarmling",
+    "swarmling",
+    "swarmling",
+    "swarmling",
+    "swarmling",
+    "swarmling",
+    "swarmling",
+    "swarmling",
+    "swarmling",
+    "swarmling"
+   ]
+  },
+  {
+   "id": "sample-bio-brood",
+   "name": "Bio: Brood Wall",
+   "race": "biological",
+   "roster": [
+    "brute",
+    "broodmother",
+    "swarmling",
+    "swarmling",
+    "brute",
+    "broodmother",
+    "swarmling",
+    "swarmling",
+    "brute",
+    "broodmother",
+    "swarmling",
+    "swarmling",
+    "brute",
+    "broodmother",
+    "swarmling",
+    "swarmling"
+   ]
+  },
+  {
+   "id": "sample-ad-split",
+   "name": "Adaptable: Split & Adapt",
+   "race": "adaptable",
+   "roster": [
+    "splitter",
+    "morph",
+    "morph",
+    "splitter",
+    "morph",
+    "morph",
+    "splitter",
+    "morph",
+    "morph",
+    "splitter",
+    "morph",
+    "morph",
+    "splitter",
+    "morph",
+    "morph",
+    "splitter",
+    "morph",
+    "morph"
+   ]
+  },
+  {
+   "id": "sample-ad-chimera",
+   "name": "Adaptable: Chimera Escort",
+   "race": "adaptable",
+   "roster": [
+    "chimera",
+    "morph",
+    "morph",
+    "splitter",
+    "chimera",
+    "morph",
+    "morph",
+    "splitter",
+    "chimera",
+    "morph",
+    "morph",
+    "splitter"
+   ]
+  },
+  {
+   "id": "sample-tech-shield",
+   "name": "Tech: Shielded Drones",
+   "race": "technological",
+   "roster": [
+    "aegis",
+    "drone",
+    "drone",
+    "drone",
+    "aegis",
+    "drone",
+    "drone",
+    "drone",
+    "aegis",
+    "drone",
+    "drone",
+    "drone",
+    "aegis",
+    "drone",
+    "drone",
+    "drone"
+   ]
+  },
+  {
+   "id": "sample-tech-emp",
+   "name": "Tech: EMP Column",
+   "race": "technological",
+   "roster": [
+    "disruptor",
+    "aegis",
+    "drone",
+    "drone",
+    "disruptor",
+    "aegis",
+    "drone",
+    "drone",
+    "disruptor",
+    "aegis",
+    "drone",
+    "drone",
+    "disruptor",
+    "aegis",
+    "drone",
+    "drone"
+   ]
+  }
+ ]
+}

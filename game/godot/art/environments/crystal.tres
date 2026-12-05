@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="EnvironmentPreset" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/render/environment_preset.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+biome_name = "Crystal Hollows"
+ground_top = Color(0.2314, 0.2471, 0.3882, 1)
+ground_top_alt = Color(0.2784, 0.2980, 0.4706, 1)
+ground_side = Color(0.1765, 0.1647, 0.2706, 1)
+ground_side_dark = Color(0.0902, 0.0863, 0.1647, 1)
+trench_floor = Color(0.1412, 0.1216, 0.2275, 1)
+path_flow = Color(0.4863, 0.9529, 1.0000, 1)
+path_flow_strength = 0.9
+creep_color = Color(0.7529, 0.2980, 1.0000, 1)
+props = PackedStringArray("crystal", "rock", "crystal", "mushroom")
+prop_color_a = Color(0.3569, 0.3725, 0.5020, 1)
+prop_color_b = Color(0.3686, 0.9059, 1.0000, 1)
+prop_emission = Color(0.2196, 0.7843, 1.0000, 1)
+sky_top = Color(0.0706, 0.0588, 0.1647, 1)
+sky_horizon = Color(0.33, 0.25, 0.5, 1)
+ambient_color = Color(0.4157, 0.3922, 0.6588, 1)
+ambient_energy = 0.9
+sun_color = Color(0.7176, 0.7686, 1.0000, 1)
+sun_energy = 1.05
+sun_pitch_deg = -58.0
+sun_yaw_deg = 25.0
+fog_color = Color(0.1843, 0.1529, 0.3216, 1)
+fog_density = 0.02
+volumetric_density = 0.03
+grade_lift = Color(0.03, 0.02, 0.07, 1)
+grade_gain = Color(0.98, 0.98, 1.1, 1)
+saturation = 1.2
+vignette = 0.55
+glow_intensity = 1.15
+glow_bloom = 0.15

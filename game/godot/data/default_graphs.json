@@ -1,0 +1,298 @@
+{
+ "unit": {
+  "swarmling": [
+   {
+    "when": {
+     "type": "towerInRange",
+     "params": {
+      "tower": "flame",
+      "range": 90
+     }
+    },
+    "action": "sprint"
+   },
+   {
+    "when": {
+     "type": "selfHpAbove",
+     "params": {
+      "pct": 85
+     }
+    },
+    "action": "attack",
+    "params": {
+     "target": "weakest"
+    }
+   },
+   {
+    "action": "advance"
+   }
+  ],
+  "brute": [
+   {
+    "when": {
+     "type": "selfHpBelow",
+     "params": {
+      "pct": 35
+     }
+    },
+    "action": "sprint"
+   },
+   {
+    "when": {
+     "type": "selfHpAbove",
+     "params": {
+      "pct": 50
+     }
+    },
+    "action": "attack",
+    "params": {
+     "target": "nearest"
+    }
+   },
+   {
+    "action": "advance"
+   }
+  ],
+  "broodmother": [
+   {
+    "when": {
+     "type": "selfHpAbove",
+     "params": {
+      "pct": 75
+     }
+    },
+    "action": "split"
+   },
+   {
+    "action": "heal"
+   },
+   {
+    "action": "attack",
+    "params": {
+     "target": "weakest"
+    }
+   },
+   {
+    "action": "advance"
+   }
+  ],
+  "morph": [
+   {
+    "when": {
+     "type": "selfHpBelow",
+     "params": {
+      "pct": 90
+     }
+    },
+    "action": "adapt"
+   },
+   {
+    "action": "attack",
+    "params": {
+     "target": "nearest"
+    }
+   },
+   {
+    "action": "advance"
+   }
+  ],
+  "splitter": [
+   {
+    "when": {
+     "and": [
+      {
+       "type": "selfHpAbove",
+       "params": {
+        "pct": 80
+       }
+      },
+      {
+       "type": "towerInRange",
+       "params": {
+        "tower": "any",
+        "range": 120
+       }
+      }
+     ]
+    },
+    "action": "split"
+   },
+   {
+    "action": "adapt"
+   },
+   {
+    "action": "attack",
+    "params": {
+     "target": "nearest"
+    }
+   },
+   {
+    "action": "advance"
+   }
+  ],
+  "chimera": [
+   {
+    "action": "heal"
+   },
+   {
+    "action": "adapt"
+   },
+   {
+    "action": "attack",
+    "params": {
+     "target": "strongest"
+    }
+   },
+   {
+    "action": "advance"
+   }
+  ],
+  "drone": [
+   {
+    "when": {
+     "type": "towerInRange",
+     "params": {
+      "tower": "tesla",
+      "range": 110
+     }
+    },
+    "action": "sprint"
+   },
+   {
+    "action": "attack",
+    "params": {
+     "target": "weakest"
+    }
+   },
+   {
+    "action": "advance"
+   }
+  ],
+  "aegis": [
+   {
+    "when": {
+     "type": "towerInRange",
+     "params": {
+      "tower": "any",
+      "range": 130
+     }
+    },
+    "action": "shield"
+   },
+   {
+    "action": "attack",
+    "params": {
+     "target": "nearest"
+    }
+   },
+   {
+    "action": "advance"
+   }
+  ],
+  "disruptor": [
+   {
+    "when": {
+     "type": "towerInRange",
+     "params": {
+      "tower": "any",
+      "range": 90
+     }
+    },
+    "action": "emp"
+   },
+   {
+    "action": "attack",
+    "params": {
+     "target": "strongest"
+    }
+   },
+   {
+    "action": "advance"
+   }
+  ]
+ },
+ "tower": {
+  "gun": [
+   {
+    "when": {
+     "type": "enemiesAtLeast",
+     "params": {
+      "n": 4
+     }
+    },
+    "action": "overcharge"
+   },
+   {
+    "action": "targetFirst"
+   }
+  ],
+  "flame": [
+   {
+    "when": {
+     "type": "clusterAtLeast",
+     "params": {
+      "n": 3,
+      "range": 40
+     }
+    },
+    "action": "targetCluster"
+   },
+   {
+    "action": "targetFirst"
+   }
+  ],
+  "tesla": [
+   {
+    "when": {
+     "type": "clusterAtLeast",
+     "params": {
+      "n": 3,
+      "range": 60
+     }
+    },
+    "action": "overcharge"
+   },
+   {
+    "action": "targetCluster"
+   },
+   {
+    "action": "targetFirst"
+   }
+  ],
+  "frost": [
+   {
+    "action": "targetFirst"
+   }
+  ],
+  "pulse": [
+   {
+    "action": "targetShielded"
+   },
+   {
+    "when": {
+     "type": "enemiesAtLeast",
+     "params": {
+      "n": 3
+     }
+    },
+    "action": "overcharge"
+   },
+   {
+    "action": "targetFirst"
+   }
+  ],
+  "mortar": [
+   {
+    "action": "targetCluster"
+   },
+   {
+    "action": "targetFirst"
+   }
+  ]
+ },
+ "towerBasic": [
+  {
+   "action": "targetFirst"
+  }
+ ]
+}

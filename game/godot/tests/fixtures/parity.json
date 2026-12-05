@@ -1,0 +1,2852 @@
+{
+ "generatedFrom": "gambit-td (web/TypeScript)",
+ "codes": {
+  "defense": "GSD1.N4Ig1glgdgJiBcIYFMBmyoGdkgDQgDdkAnTCAeygQEZ8I5EBDCAWgAtHiYWBmPEKIwC2ORAEEAkgAIOXKSnRYc+RgFcALm3LEEISf3XIhABwA2jQwgBM+dRBK7M6xrE5x82ZAx63yAdxJMBABtUExTcnUEABYAdlsAT2NREENwxn5TZCJTa3xjCzZdACMQAF9cMIio+B4ANkTk3WNVU2xM7ORc+BsQAs1dDIqqyOsADkaUlrblECycvL7CwfLKkHDR+GiATkndVHMRDoX4amH16usfVKSp1vb8ea7F-qKmVZGagFZe9Vv9w6zJ7dM4AXXwAHNiIxjGwgvBQGlzAhQERSBQqKd8KooBB1AAVf6IJEZfAwchCZiY1L+Bz4KDkFDw0Igei6YjkUZ7RAcrkgAAeCG2dQADPgEggeNExUtoUJ4cAyuc2YhsFkAMbqbQAfWoBiJ6y6yE12n4gvgsRFMoltWl+U4wgVF0i8K+SrWKtSnAhyHUADEIKR1NqrPqmsTvb6A0GzTE7SAbfGCnKFe7QJ6sowwBIhEJoBhg3xuXNkFmc3moAXYz0reKYjLk46USBoVAfTRRWnWQwvcQfeoAMpseymFAwbXRMMpZx931Dkdj6vReM26jbBsO+Uorue8ho9WyH3ar5T3R7kgHyNLleSpOb1PKnvq0yqJwkMTqAAypac2rqp8QZ9X0MYgP2-RgnGrKxawTW8NxTZtMWuVt23gTtH10Gd+wAYRfN9iG1WIAN7HC8JA69rRidd7QQhEdx7LCo0DX8xmIxj-WYqJ8HNZdKLQu9aMVMpwRALwfWZdMez8PV8FQDkhEQxkUjVY0tQImS+m0GoQHIDRVhpRSUHZTkuM04htOgcoMMQPxQ1k+TDOnSMOKDEN+GMLSzz0ioDIRAQlMcI0TXU9zPMQYo9Xo3Q-CLEA5IpRzdEzbNc3zKBC1C8yvKiHytUSiNZxc387LM7S-DYDArI9KTJ3shK-IZIyCv7ecujHCdMu03Sct8fLDQ1NTdU6kpQyimyTzqhSGoCxBz2IS9Z2PYbZu83rpqa-rVJ1DSPKy8K+DGkA-H-Sa+qA-CwJ-YMTtK7L9Ly9aUjmhajwm26bIqqhDr8IjTsezDnNw4CSEI5adNW3zQEa5SgsGnawpAYpJ2+1i-qhmaSKY1zUfe8Gesh-yNpU4KhvyBHihPJVQR86Z2j8tEyEoGhsVxAkDVp2ZyUpSziVpHR6SUiTu2Mvk-nDFsTOrYU+KleCmzo6zNpJjSxZhgbTW4hBLRlgT5c+V1DvY6NirY5zjdMniby2OWtwV6qktLFKKwLbVYtVh2y1Syt0qgmDExtp0UNEah0Pt5q52HNqvA64t2Na0cvAoutTmo2U9cN5z4-at73fDwdI4T9wBTjHWA+3RXnsPZA-2Iyur01rYrZ2Mu7ck3QMCMexMEuiDg1+m5xY7vNkG7r8rt9vjm5ovWBElDPCvN7UcdzzGiotkvk7qXXbaEkSxJHkI25sjT4qm9Gidh7awe6+7yD63lTN2iyvsV2z+FPvqjc4tyyb2vHb76sTOGYMIpVSPkdWKH9-qIGSuWNKGVf5dQhg9c+TkF7fxKk-aKn0wHCxsrVOKDloGryztHAhWCVr4xQYTNWW0QqIJGrgz0fg3pQNQQDQqpDxxvQof-XKd9iFAKvgw-aTCpI3TYTQs8+4q41xEXwta7DVSX3objJGYjor90kdDdulZh6j3Ar+fuvCb78L6nXRaN1eHlUqijd+RClGr0XjjExyCBGOKEao3hFMrLU1koCZsDMMTMxADiPEhJxYHGEJzCkVJMJ834NDIWnoH7EVSQ3aWyc1wtyEmHJWwDiyeOrNrLJqdGw72dOoeEPB579kXiVFeX8YwN14snbeD48mwK9i7N2BounOx9g3aCk8ckthcKhEOIpam+iBvhGOA80GkWBvzYujc+LZOnjvQ650QI91-DnA0Oz3xj17hPUpoykL4CDvWaZa85ELI4XUziSdYK2hyVTfA+9klSRPg4qRyj1ZeIRqYxR-yJZ8l4ZZb6JVtEYyaSbeRIKCY6IBXQ0majIqv0gX8lFJZPYDIQbjJF1DcXwuDJghGNiX55L8AQ2FG12KzJAvM1xVD3Fgs8ei7xo1X6sJxRjI5oETn7Ovm4z+gMyIg3IZSnB30JH8oZWbb+VjgVisESorl5MDrCXdCAdUxBSyGBgB+BAUygA",
+  "swarm": "GSS1.N4Ig1glgdgJiBcIDOB3AhgJwLYgDQgDcBTDJCAeygQEZ8I5Ek0sAHAGyIFo0ZOl2IAFzwgozIghABBGGhaC0AIw7wABAGUBg1QDJVMucPwY0AYwmIehpRxEZySQSQQBtZFqcYRWchhYALb18AkX42IU8gv0D8H2jQj2dY4JiQOJD8MIiktJSojPdwwUjk+NKCrOKc9NSakABdfABzEwCkBFBKyPhQYlIKKnhaEABXKCEAFQBPFgtC7K98KHIYInb4F1B6SXtyIxBBGbnd-YAPBABOADYABnwphAAmK4BWfBZMZnXgAF8f3C2DGQRA4pkEvgA+tQRIdZpIkCCiGDfCJzvAAOw3O4gB7wZ5vEAfExYb7INh7dYAFj+AJA20YWghjxhR3hWlRCEplOxuO570+JI6NMBkjQsAhAGYWXDLLAOXjHjzOdiiV8hf8RYwQQAzAASLCkinIxAhlOlcwRbD1BqNxHlnGoSvgKoFpJYYIQAA4bsK6UDwSgSABJKAAJTFTSIEJe5skAeDYYjEnwaIdTsdLuJpPjXllD2MSZoit99JAVnkEKuscssnk8q56YumbVPRLQLQxTMYAh6OrZc7pjA9b5OIQEpHqsFPQOmEjwkQUCImDWwjbopgBDF5ghnr7PE3UHMw6dlKb-Kz6saICIMEj602fskKGh+G19hw0+Wq3hiORGChIgsL484gOQIyrvg4IdKIKzHOQeyAcBkjQCAa6ICgzKvu+0FfhajKYYSSGIGBEEHOQOGwT+oLgv+L6ERgIGKNCaEgCgUpYeQH6gLhVHWoaxpRma7xEaB4GoZB5GfpRsowJKiEMaKqEao+6FCSAb6cRR36IDmIbhlAkbRvJIEkeJZFaXMYqyex9GMUptKligMYcVxMHaWW4o2UBCnEWJ-zmVJ7mVEyxlPv4RBUCxKBVi5FnroYlahb5pFQYFFq-jRAHCT5ICKMyUW9rFaWigO3aFbZkimf5qXcdJwLUZCdHeYxUpRbuRW1e5+5blG7UVclZk1W56UNbRSW5Wafz1P5dTTn0ZCUDQ+BjJMrKIHUSywfemogCcfZ7Smly3PcNBnoSrrqg5QKWkimV0bCI23Sih0YliJ1DGdk6kkg5KCOsEoseWgghZBa1lrWZyciOvLNlOvzKaWlrWgAQiC5AoHJoMyvVKNoyg8qKiesNuh68BNoDpWmnupXHu91CfRd04KBgc6SIuy6OPZO3dYeUbOQcYM80eL0Nu947E5e+A3nerg7c+Igaa5PFaqNWX9aJKWSZ1cEIdlIEoVFBGK3FNYJQRzWVX5Ekm-VT1jXrkhMVzKmsTZxvFSruPkhjXkiVV1se+DZvjSg4WRQjQIoGp7vayVCiDlTDsDdVWvDVRdtqxbiB5c7jn8zHac1ge2781nGuDanyu23+mciYorU-NN-lIGBGBHowzDsMmM4cFAf1CvgRqUPeV5jOSg43gAcltrij1A49gDeACq4z9xsV6mBgS5ODAUjzj6QA",
+  "swarmId": "sample-ad-split",
+  "defenseJson": "{\"kind\":\"defense\",\"version\":1,\"id\":\"ai-hard-3\",\"name\":\"AI hard defense\",\"author\":\"AI\",\"template\":2,\"tier\":\"standard\",\"seed\":3,\"towers\":[{\"slot\":47,\"type\":\"tesla\",\"level\":2,\"path\":\"b\"},{\"slot\":36,\"type\":\"pulse\",\"level\":2,\"path\":\"a\"},{\"slot\":28,\"type\":\"pulse\",\"level\":2,\"path\":\"a\"},{\"slot\":49,\"type\":\"flame\",\"level\":1},{\"slot\":23,\"type\":\"pulse\",\"level\":2,\"path\":\"a\"},{\"slot\":52,\"type\":\"flame\",\"level\":1}],\"graphs\":{\"tesla\":{\"version\":1,\"unitType\":\"tesla\",\"domain\":\"tower\",\"nodes\":[{\"id\":\"root\",\"type\":\"root\",\"x\":960,\"y\":340,\"params\":{}},{\"id\":\"selector_1\",\"type\":\"selector\",\"x\":700,\"y\":340,\"params\":{\"slots\":5}},{\"id\":\"targetFirst_2\",\"type\":\"targetFirst\",\"x\":440,\"y\":40,\"params\":{}},{\"id\":\"leakImminent_3\",\"type\":\"leakImminent\",\"x\":200,\"y\":40,\"params\":{\"range\":160}},{\"id\":\"targetShielded_4\",\"type\":\"targetShielded\",\"x\":440,\"y\":190,\"params\":{}},{\"id\":\"overcharge_5\",\"type\":\"overcharge\",\"x\":440,\"y\":340,\"params\":{}},{\"id\":\"clusterAtLeast_6\",\"type\":\"clusterAtLeast\",\"x\":200,\"y\":340,\"params\":{\"n\":3,\"range\":60}},{\"id\":\"targetCluster_7\",\"type\":\"targetCluster\",\"x\":440,\"y\":490,\"params\":{}},{\"id\":\"targetFirst_8\",\"type\":\"targetFirst\",\"x\":440,\"y\":640,\"params\":{}}],\"edges\":[{\"id\":\"w1\",\"from\":{\"node\":\"selector_1\",\"port\":\"out\"},\"to\":{\"node\":\"root\",\"port\":\"in\"}},{\"id\":\"w2\",\"from\":{\"node\":\"targetFirst_2\",\"port\":\"out\"},\"to\":{\"node\":\"selector_1\",\"port\":\"b1\"}},{\"id\":\"w3\",\"from\":{\"node\":\"leakImminent_3\",\"port\":\"out\"},\"to\":{\"node\":\"targetFirst_2\",\"port\":\"when\"}},{\"id\":\"w4\",\"from\":{\"node\":\"targetShielded_4\",\"port\":\"out\"},\"to\":{\"node\":\"selector_1\",\"port\":\"b2\"}},{\"id\":\"w5\",\"from\":{\"node\":\"overcharge_5\",\"port\":\"out\"},\"to\":{\"node\":\"selector_1\",\"port\":\"b3\"}},{\"id\":\"w6\",\"from\":{\"node\":\"clusterAtLeast_6\",\"port\":\"out\"},\"to\":{\"node\":\"overcharge_5\",\"port\":\"when\"}},{\"id\":\"w7\",\"from\":{\"node\":\"targetCluster_7\",\"port\":\"out\"},\"to\":{\"node\":\"selector_1\",\"port\":\"b4\"}},{\"id\":\"w8\",\"from\":{\"node\":\"targetFirst_8\",\"port\":\"out\"},\"to\":{\"node\":\"selector_1\",\"port\":\"b5\"}}]},\"pulse\":{\"version\":1,\"unitType\":\"pulse\",\"domain\":\"tower\",\"nodes\":[{\"id\":\"root\",\"type\":\"root\",\"x\":960,\"y\":340,\"params\":{}},{\"id\":\"selector_1\",\"type\":\"selector\",\"x\":700,\"y\":340,\"params\":{\"slots\":5}},{\"id\":\"targetFirst_2\",\"type\":\"targetFirst\",\"x\":440,\"y\":40,\"params\":{}},{\"id\":\"leakImminent_3\",\"type\":\"leakImminent\",\"x\":200,\"y\":40,\"params\":{\"range\":160}},{\"id\":\"targetShielded_4\",\"type\":\"targetShielded\",\"x\":440,\"y\":190,\"params\":{}},{\"id\":\"targetShielded_5\",\"type\":\"targetShielded\",\"x\":440,\"y\":340,\"params\":{}},{\"id\":\"overcharge_6\",\"type\":\"overcharge\",\"x\":440,\"y\":490,\"params\":{}},{\"id\":\"enemiesAtLeast_7\",\"type\":\"enemiesAtLeast\",\"x\":200,\"y\":490,\"params\":{\"n\":3}},{\"id\":\"targetFirst_8\",\"type\":\"targetFirst\",\"x\":440,\"y\":640,\"params\":{}}],\"edges\":[{\"id\":\"w1\",\"from\":{\"node\":\"selector_1\",\"port\":\"out\"},\"to\":{\"node\":\"root\",\"port\":\"in\"}},{\"id\":\"w2\",\"from\":{\"node\":\"targetFirst_2\",\"port\":\"out\"},\"to\":{\"node\":\"selector_1\",\"port\":\"b1\"}},{\"id\":\"w3\",\"from\":{\"node\":\"leakImminent_3\",\"port\":\"out\"},\"to\":{\"node\":\"targetFirst_2\",\"port\":\"when\"}},{\"id\":\"w4\",\"from\":{\"node\":\"targetShielded_4\",\"port\":\"out\"},\"to\":{\"node\":\"selector_1\",\"port\":\"b2\"}},{\"id\":\"w5\",\"from\":{\"node\":\"targetShielded_5\",\"port\":\"out\"},\"to\":{\"node\":\"selector_1\",\"port\":\"b3\"}},{\"id\":\"w6\",\"from\":{\"node\":\"overcharge_6\",\"port\":\"out\"},\"to\":{\"node\":\"selector_1\",\"port\":\"b4\"}},{\"id\":\"w7\",\"from\":{\"node\":\"enemiesAtLeast_7\",\"port\":\"out\"},\"to\":{\"node\":\"overcharge_6\",\"port\":\"when\"}},{\"id\":\"w8\",\"from\":{\"node\":\"targetFirst_8\",\"port\":\"out\"},\"to\":{\"node\":\"selector_1\",\"port\":\"b5\"}}]},\"flame\":{\"version\":1,\"unitType\":\"flame\",\"domain\":\"tower\",\"nodes\":[{\"id\":\"root\",\"type\":\"root\",\"x\":960,\"y\":190,\"params\":{}},{\"id\":\"selector_1\",\"type\":\"selector\",\"x\":700,\"y\":190,\"params\":{\"slots\":3}},{\"id\":\"targetFirst_2\",\"type\":\"targetFirst\",\"x\":440,\"y\":40,\"params\":{}},{\"id\":\"leakImminent_3\",\"type\":\"leakImminent\",\"x\":200,\"y\":40,\"params\":{\"range\":160}},{\"id\":\"targetCluster_4\",\"type\":\"targetCluster\",\"x\":440,\"y\":190,\"params\":{}},{\"id\":\"clusterAtLeast_5\",\"type\":\"clusterAtLeast\",\"x\":200,\"y\":190,\"params\":{\"n\":3,\"range\":40}},{\"id\":\"targetFirst_6\",\"type\":\"targetFirst\",\"x\":440,\"y\":340,\"params\":{}}],\"edges\":[{\"id\":\"w1\",\"from\":{\"node\":\"selector_1\",\"port\":\"out\"},\"to\":{\"node\":\"root\",\"port\":\"in\"}},{\"id\":\"w2\",\"from\":{\"node\":\"targetFirst_2\",\"port\":\"out\"},\"to\":{\"node\":\"selector_1\",\"port\":\"b1\"}},{\"id\":\"w3\",\"from\":{\"node\":\"leakImminent_3\",\"port\":\"out\"},\"to\":{\"node\":\"targetFirst_2\",\"port\":\"when\"}},{\"id\":\"w4\",\"from\":{\"node\":\"targetCluster_4\",\"port\":\"out\"},\"to\":{\"node\":\"selector_1\",\"port\":\"b2\"}},{\"id\":\"w5\",\"from\":{\"node\":\"clusterAtLeast_5\",\"port\":\"out\"},\"to\":{\"node\":\"targetCluster_4\",\"port\":\"when\"}},{\"id\":\"w6\",\"from\":{\"node\":\"targetFirst_6\",\"port\":\"out\"},\"to\":{\"node\":\"selector_1\",\"port\":\"b3\"}}]}},\"createdAt\":0}"
+ },
+ "rng": [
+  {
+   "seed": 1,
+   "values": [
+    0.6270739405881613,
+    0.002735721180215478,
+    0.5274470399599522,
+    0.9810509674716741,
+    0.9683778982143849,
+    0.281103502959013,
+    0.6128388606011868,
+    0.7207431411370635
+   ]
+  },
+  {
+   "seed": 42,
+   "values": [
+    0.6011037519201636,
+    0.44829055899754167,
+    0.8524657934904099,
+    0.6697340414393693,
+    0.17481389874592423,
+    0.5265925421845168,
+    0.2732279943302274,
+    0.6247446539346129
+   ]
+  },
+  {
+   "seed": 123456789,
+   "values": [
+    0.2577907438389957,
+    0.9707721115555614,
+    0.7853280142880976,
+    0.20616457983851433,
+    0.30307188746519387,
+    0.7470660470426083,
+    0.7787336520850658,
+    0.2845096290111542
+   ]
+  },
+  {
+   "seed": 4294967295,
+   "values": [
+    0.8964226141106337,
+    0.189478256739676,
+    0.7156526781618595,
+    0.9440599093213677,
+    0.8452364315744489,
+    0.5391399988438934,
+    0.6804977387655526,
+    0.4755720964167267
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "seed": 13,
+   "depth": 0,
+   "kind": "battle",
+   "quota": 4,
+   "budget": 150,
+   "towers": [
+    {
+     "type": "gun",
+     "x": 696,
+     "y": 246,
+     "level": 1
+    },
+    {
+     "type": "gun",
+     "x": 675,
+     "y": 121,
+     "level": 1
+    },
+    {
+     "type": "frost",
+     "x": 747,
+     "y": 409,
+     "level": 1
+    }
+   ],
+   "smart": false
+  },
+  {
+   "seed": 26,
+   "depth": 2,
+   "kind": "elite",
+   "quota": 8,
+   "budget": 310,
+   "towers": [
+    {
+     "type": "gun",
+     "x": 739,
+     "y": 227,
+     "level": 2,
+     "path": "a"
+    },
+    {
+     "type": "tesla",
+     "x": 133,
+     "y": 218,
+     "level": 1
+    },
+    {
+     "type": "tesla",
+     "x": 831,
+     "y": 236,
+     "level": 2,
+     "path": "a"
+    },
+    {
+     "type": "frost",
+     "x": 267,
+     "y": 177,
+     "level": 1
+    },
+    {
+     "type": "gun",
+     "x": 467,
+     "y": 335,
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "type": "tesla",
+     "x": 494,
+     "y": 473,
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "type": "pulse",
+     "x": 248,
+     "y": 295,
+     "level": 1
+    },
+    {
+     "type": "tesla",
+     "x": 576,
+     "y": 306,
+     "level": 2,
+     "path": "b"
+    }
+   ],
+   "smart": false
+  },
+  {
+   "seed": 39,
+   "depth": 3,
+   "kind": "battle",
+   "quota": 8,
+   "budget": 345,
+   "towers": [
+    {
+     "type": "pulse",
+     "x": 811,
+     "y": 311,
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "type": "gun",
+     "x": 267,
+     "y": 243,
+     "level": 2,
+     "path": "a"
+    },
+    {
+     "type": "gun",
+     "x": 717,
+     "y": 487,
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "type": "pulse",
+     "x": 262,
+     "y": 300,
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "type": "flame",
+     "x": 730,
+     "y": 253,
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "type": "tesla",
+     "x": 454,
+     "y": 296,
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "type": "pulse",
+     "x": 786,
+     "y": 493,
+     "level": 2,
+     "path": "b"
+    }
+   ],
+   "smart": false
+  },
+  {
+   "seed": 52,
+   "depth": 4,
+   "kind": "boss",
+   "quota": 10,
+   "budget": 500,
+   "towers": [
+    {
+     "type": "mortar",
+     "x": 517,
+     "y": 398,
+     "level": 3,
+     "path": "b"
+    },
+    {
+     "type": "pulse",
+     "x": 340,
+     "y": 332,
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "type": "pulse",
+     "x": 800,
+     "y": 218,
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "type": "gun",
+     "x": 162,
+     "y": 370,
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "type": "tesla",
+     "x": 311,
+     "y": 491,
+     "level": 3,
+     "path": "a"
+    },
+    {
+     "type": "gun",
+     "x": 682,
+     "y": 393,
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "type": "pulse",
+     "x": 481,
+     "y": 211,
+     "level": 2,
+     "path": "a"
+    },
+    {
+     "type": "pulse",
+     "x": 596,
+     "y": 125,
+     "level": 3,
+     "path": "b"
+    },
+    {
+     "type": "pulse",
+     "x": 295,
+     "y": 308,
+     "level": 3,
+     "path": "b"
+    }
+   ],
+   "smart": false
+  },
+  {
+   "seed": 7,
+   "depth": 5,
+   "kind": "boss",
+   "quota": 11,
+   "budget": 565,
+   "towers": [
+    {
+     "type": "pulse",
+     "x": 351,
+     "y": 56,
+     "level": 3,
+     "path": "b"
+    },
+    {
+     "type": "gun",
+     "x": 137,
+     "y": 228,
+     "level": 2,
+     "path": "a"
+    },
+    {
+     "type": "flame",
+     "x": 811,
+     "y": 215,
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "type": "tesla",
+     "x": 568,
+     "y": 461,
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "type": "gun",
+     "x": 497,
+     "y": 464,
+     "level": 3,
+     "path": "a"
+    },
+    {
+     "type": "tesla",
+     "x": 627,
+     "y": 472,
+     "level": 2,
+     "path": "a"
+    },
+    {
+     "type": "gun",
+     "x": 771,
+     "y": 468,
+     "level": 3,
+     "path": "a"
+    },
+    {
+     "type": "mortar",
+     "x": 466,
+     "y": 269,
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "type": "gun",
+     "x": 733,
+     "y": 390,
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "type": "mortar",
+     "x": 567,
+     "y": 306,
+     "level": 2,
+     "path": "b"
+    }
+   ],
+   "smart": true
+  }
+ ],
+ "maps": [
+  {
+   "seed": 1,
+   "nodes": [
+    {
+     "id": "d0n0",
+     "depth": 0,
+     "next": [
+      "d1n0",
+      "d1n1"
+     ],
+     "seed": 627073941,
+     "kind": "battle"
+    },
+    {
+     "id": "d1n0",
+     "depth": 1,
+     "next": [
+      "d2n0"
+     ],
+     "seed": 527447040,
+     "kind": "battle"
+    },
+    {
+     "id": "d1n1",
+     "depth": 1,
+     "next": [
+      "d2n2",
+      "d2n1"
+     ],
+     "seed": 968377899,
+     "kind": "elite"
+    },
+    {
+     "id": "d2n0",
+     "depth": 2,
+     "next": [
+      "d3n0"
+     ],
+     "seed": 720743142,
+     "kind": "battle"
+    },
+    {
+     "id": "d2n1",
+     "depth": 2,
+     "next": [
+      "d3n1",
+      "d3n0"
+     ],
+     "seed": 994822946,
+     "kind": "battle"
+    },
+    {
+     "id": "d2n2",
+     "depth": 2,
+     "next": [
+      "d3n1"
+     ],
+     "seed": 488788318,
+     "kind": "elite"
+    },
+    {
+     "id": "d3n0",
+     "depth": 3,
+     "next": [
+      "d4n0"
+     ],
+     "seed": 247523897,
+     "kind": "elite"
+    },
+    {
+     "id": "d3n1",
+     "depth": 3,
+     "next": [
+      "d4n0"
+     ],
+     "seed": 489143896,
+     "kind": "elite"
+    },
+    {
+     "id": "d4n0",
+     "depth": 4,
+     "next": [],
+     "seed": 394619317,
+     "kind": "boss"
+    }
+   ]
+  },
+  {
+   "seed": 99,
+   "nodes": [
+    {
+     "id": "d0n0",
+     "depth": 0,
+     "next": [
+      "d1n0",
+      "d1n1",
+      "d1n2"
+     ],
+     "seed": 260465813,
+     "kind": "battle"
+    },
+    {
+     "id": "d1n0",
+     "depth": 1,
+     "next": [
+      "d2n0"
+     ],
+     "seed": 540871535,
+     "kind": "battle"
+    },
+    {
+     "id": "d1n1",
+     "depth": 1,
+     "next": [
+      "d2n1"
+     ],
+     "seed": 1138709,
+     "kind": "battle"
+    },
+    {
+     "id": "d1n2",
+     "depth": 1,
+     "next": [
+      "d2n1"
+     ],
+     "seed": 11350847,
+     "kind": "elite"
+    },
+    {
+     "id": "d2n0",
+     "depth": 2,
+     "next": [
+      "d3n0"
+     ],
+     "seed": 670941547,
+     "kind": "battle"
+    },
+    {
+     "id": "d2n1",
+     "depth": 2,
+     "next": [
+      "d3n2",
+      "d3n1"
+     ],
+     "seed": 64387779,
+     "kind": "elite"
+    },
+    {
+     "id": "d3n0",
+     "depth": 3,
+     "next": [
+      "d4n0"
+     ],
+     "seed": 253049660,
+     "kind": "elite"
+    },
+    {
+     "id": "d3n1",
+     "depth": 3,
+     "next": [
+      "d4n0"
+     ],
+     "seed": 458166482,
+     "kind": "battle"
+    },
+    {
+     "id": "d3n2",
+     "depth": 3,
+     "next": [
+      "d4n0"
+     ],
+     "seed": 491771150,
+     "kind": "elite"
+    },
+    {
+     "id": "d4n0",
+     "depth": 4,
+     "next": [],
+     "seed": 556814337,
+     "kind": "boss"
+    }
+   ]
+  },
+  {
+   "seed": 2024,
+   "nodes": [
+    {
+     "id": "d0n0",
+     "depth": 0,
+     "next": [
+      "d1n0",
+      "d1n1",
+      "d1n2"
+     ],
+     "seed": 811762374,
+     "kind": "battle"
+    },
+    {
+     "id": "d1n0",
+     "depth": 1,
+     "next": [
+      "d2n0",
+      "d2n1"
+     ],
+     "seed": 650525886,
+     "kind": "battle"
+    },
+    {
+     "id": "d1n1",
+     "depth": 1,
+     "next": [
+      "d2n1"
+     ],
+     "seed": 518940794,
+     "kind": "battle"
+    },
+    {
+     "id": "d1n2",
+     "depth": 1,
+     "next": [
+      "d2n1",
+      "d2n0"
+     ],
+     "seed": 360344355,
+     "kind": "elite"
+    },
+    {
+     "id": "d2n0",
+     "depth": 2,
+     "next": [
+      "d3n0"
+     ],
+     "seed": 702215558,
+     "kind": "battle"
+    },
+    {
+     "id": "d2n1",
+     "depth": 2,
+     "next": [
+      "d3n1"
+     ],
+     "seed": 796913014,
+     "kind": "battle"
+    },
+    {
+     "id": "d3n0",
+     "depth": 3,
+     "next": [
+      "d4n0"
+     ],
+     "seed": 469052109,
+     "kind": "battle"
+    },
+    {
+     "id": "d3n1",
+     "depth": 3,
+     "next": [
+      "d4n0"
+     ],
+     "seed": 926771959,
+     "kind": "elite"
+    },
+    {
+     "id": "d4n0",
+     "depth": 4,
+     "next": [],
+     "seed": 4300647,
+     "kind": "boss"
+    }
+   ]
+  }
+ ],
+ "slots": [
+  [
+   {
+    "id": 0,
+    "x": 40,
+    "y": 220
+   },
+   {
+    "id": 1,
+    "x": 40,
+    "y": 320
+   },
+   {
+    "id": 2,
+    "x": 98,
+    "y": 220
+   },
+   {
+    "id": 3,
+    "x": 98,
+    "y": 320
+   },
+   {
+    "id": 4,
+    "x": 156,
+    "y": 220
+   },
+   {
+    "id": 5,
+    "x": 156,
+    "y": 320
+   },
+   {
+    "id": 6,
+    "x": 214,
+    "y": 320
+   },
+   {
+    "id": 7,
+    "x": 270,
+    "y": 218
+   },
+   {
+    "id": 8,
+    "x": 170,
+    "y": 160
+   },
+   {
+    "id": 9,
+    "x": 270,
+    "y": 160
+   },
+   {
+    "id": 10,
+    "x": 228,
+    "y": 60
+   },
+   {
+    "id": 11,
+    "x": 286,
+    "y": 60
+   },
+   {
+    "id": 12,
+    "x": 344,
+    "y": 60
+   },
+   {
+    "id": 13,
+    "x": 344,
+    "y": 160
+   },
+   {
+    "id": 14,
+    "x": 402,
+    "y": 60
+   },
+   {
+    "id": 15,
+    "x": 402,
+    "y": 160
+   },
+   {
+    "id": 16,
+    "x": 460,
+    "y": 60
+   },
+   {
+    "id": 17,
+    "x": 460,
+    "y": 160
+   },
+   {
+    "id": 18,
+    "x": 518,
+    "y": 60
+   },
+   {
+    "id": 19,
+    "x": 570,
+    "y": 166
+   },
+   {
+    "id": 20,
+    "x": 570,
+    "y": 224
+   },
+   {
+    "id": 21,
+    "x": 470,
+    "y": 224
+   },
+   {
+    "id": 22,
+    "x": 570,
+    "y": 282
+   },
+   {
+    "id": 23,
+    "x": 470,
+    "y": 282
+   },
+   {
+    "id": 24,
+    "x": 570,
+    "y": 340
+   },
+   {
+    "id": 25,
+    "x": 470,
+    "y": 340
+   },
+   {
+    "id": 26,
+    "x": 470,
+    "y": 398
+   },
+   {
+    "id": 27,
+    "x": 546,
+    "y": 480
+   },
+   {
+    "id": 28,
+    "x": 604,
+    "y": 380
+   },
+   {
+    "id": 29,
+    "x": 604,
+    "y": 480
+   },
+   {
+    "id": 30,
+    "x": 662,
+    "y": 380
+   },
+   {
+    "id": 31,
+    "x": 662,
+    "y": 480
+   },
+   {
+    "id": 32,
+    "x": 720,
+    "y": 380
+   },
+   {
+    "id": 33,
+    "x": 720,
+    "y": 480
+   },
+   {
+    "id": 34,
+    "x": 778,
+    "y": 480
+   },
+   {
+    "id": 35,
+    "x": 830,
+    "y": 374
+   },
+   {
+    "id": 36,
+    "x": 730,
+    "y": 316
+   },
+   {
+    "id": 37,
+    "x": 830,
+    "y": 316
+   },
+   {
+    "id": 38,
+    "x": 792,
+    "y": 220
+   },
+   {
+    "id": 39,
+    "x": 850,
+    "y": 220
+   },
+   {
+    "id": 40,
+    "x": 908,
+    "y": 220
+   },
+   {
+    "id": 41,
+    "x": 908,
+    "y": 320
+   }
+  ],
+  [
+   {
+    "id": 0,
+    "x": 40,
+    "y": 40
+   },
+   {
+    "id": 1,
+    "x": 40,
+    "y": 140
+   },
+   {
+    "id": 2,
+    "x": 98,
+    "y": 40
+   },
+   {
+    "id": 3,
+    "x": 98,
+    "y": 140
+   },
+   {
+    "id": 4,
+    "x": 156,
+    "y": 40
+   },
+   {
+    "id": 5,
+    "x": 156,
+    "y": 140
+   },
+   {
+    "id": 6,
+    "x": 214,
+    "y": 40
+   },
+   {
+    "id": 7,
+    "x": 214,
+    "y": 140
+   },
+   {
+    "id": 8,
+    "x": 272,
+    "y": 40
+   },
+   {
+    "id": 9,
+    "x": 272,
+    "y": 140
+   },
+   {
+    "id": 10,
+    "x": 330,
+    "y": 40
+   },
+   {
+    "id": 11,
+    "x": 330,
+    "y": 140
+   },
+   {
+    "id": 12,
+    "x": 388,
+    "y": 40
+   },
+   {
+    "id": 13,
+    "x": 388,
+    "y": 140
+   },
+   {
+    "id": 14,
+    "x": 446,
+    "y": 40
+   },
+   {
+    "id": 15,
+    "x": 446,
+    "y": 140
+   },
+   {
+    "id": 16,
+    "x": 504,
+    "y": 40
+   },
+   {
+    "id": 17,
+    "x": 504,
+    "y": 140
+   },
+   {
+    "id": 18,
+    "x": 562,
+    "y": 40
+   },
+   {
+    "id": 19,
+    "x": 562,
+    "y": 140
+   },
+   {
+    "id": 20,
+    "x": 620,
+    "y": 40
+   },
+   {
+    "id": 21,
+    "x": 620,
+    "y": 140
+   },
+   {
+    "id": 22,
+    "x": 678,
+    "y": 40
+   },
+   {
+    "id": 23,
+    "x": 678,
+    "y": 140
+   },
+   {
+    "id": 24,
+    "x": 736,
+    "y": 40
+   },
+   {
+    "id": 25,
+    "x": 810,
+    "y": 124
+   },
+   {
+    "id": 26,
+    "x": 810,
+    "y": 182
+   },
+   {
+    "id": 27,
+    "x": 710,
+    "y": 182
+   },
+   {
+    "id": 28,
+    "x": 810,
+    "y": 240
+   },
+   {
+    "id": 29,
+    "x": 732,
+    "y": 320
+   },
+   {
+    "id": 30,
+    "x": 674,
+    "y": 320
+   },
+   {
+    "id": 31,
+    "x": 674,
+    "y": 220
+   },
+   {
+    "id": 32,
+    "x": 616,
+    "y": 320
+   },
+   {
+    "id": 33,
+    "x": 616,
+    "y": 220
+   },
+   {
+    "id": 34,
+    "x": 558,
+    "y": 320
+   },
+   {
+    "id": 35,
+    "x": 558,
+    "y": 220
+   },
+   {
+    "id": 36,
+    "x": 500,
+    "y": 320
+   },
+   {
+    "id": 37,
+    "x": 500,
+    "y": 220
+   },
+   {
+    "id": 38,
+    "x": 442,
+    "y": 320
+   },
+   {
+    "id": 39,
+    "x": 442,
+    "y": 220
+   },
+   {
+    "id": 40,
+    "x": 384,
+    "y": 320
+   },
+   {
+    "id": 41,
+    "x": 384,
+    "y": 220
+   },
+   {
+    "id": 42,
+    "x": 326,
+    "y": 320
+   },
+   {
+    "id": 43,
+    "x": 326,
+    "y": 220
+   },
+   {
+    "id": 44,
+    "x": 268,
+    "y": 320
+   },
+   {
+    "id": 45,
+    "x": 268,
+    "y": 220
+   },
+   {
+    "id": 46,
+    "x": 210,
+    "y": 220
+   },
+   {
+    "id": 47,
+    "x": 150,
+    "y": 318
+   },
+   {
+    "id": 48,
+    "x": 250,
+    "y": 376
+   },
+   {
+    "id": 49,
+    "x": 150,
+    "y": 376
+   },
+   {
+    "id": 50,
+    "x": 150,
+    "y": 434
+   },
+   {
+    "id": 51,
+    "x": 242,
+    "y": 500
+   },
+   {
+    "id": 52,
+    "x": 300,
+    "y": 400
+   },
+   {
+    "id": 53,
+    "x": 300,
+    "y": 500
+   },
+   {
+    "id": 54,
+    "x": 358,
+    "y": 400
+   },
+   {
+    "id": 55,
+    "x": 358,
+    "y": 500
+   },
+   {
+    "id": 56,
+    "x": 416,
+    "y": 400
+   },
+   {
+    "id": 57,
+    "x": 416,
+    "y": 500
+   },
+   {
+    "id": 58,
+    "x": 474,
+    "y": 400
+   },
+   {
+    "id": 59,
+    "x": 474,
+    "y": 500
+   },
+   {
+    "id": 60,
+    "x": 532,
+    "y": 400
+   },
+   {
+    "id": 61,
+    "x": 532,
+    "y": 500
+   },
+   {
+    "id": 62,
+    "x": 590,
+    "y": 400
+   },
+   {
+    "id": 63,
+    "x": 590,
+    "y": 500
+   },
+   {
+    "id": 64,
+    "x": 648,
+    "y": 400
+   },
+   {
+    "id": 65,
+    "x": 648,
+    "y": 500
+   },
+   {
+    "id": 66,
+    "x": 706,
+    "y": 400
+   },
+   {
+    "id": 67,
+    "x": 706,
+    "y": 500
+   },
+   {
+    "id": 68,
+    "x": 764,
+    "y": 400
+   },
+   {
+    "id": 69,
+    "x": 764,
+    "y": 500
+   },
+   {
+    "id": 70,
+    "x": 822,
+    "y": 400
+   },
+   {
+    "id": 71,
+    "x": 822,
+    "y": 500
+   },
+   {
+    "id": 72,
+    "x": 880,
+    "y": 400
+   },
+   {
+    "id": 73,
+    "x": 880,
+    "y": 500
+   }
+  ],
+  [
+   {
+    "id": 0,
+    "x": 40,
+    "y": 400
+   },
+   {
+    "id": 1,
+    "x": 40,
+    "y": 500
+   },
+   {
+    "id": 2,
+    "x": 98,
+    "y": 400
+   },
+   {
+    "id": 3,
+    "x": 98,
+    "y": 500
+   },
+   {
+    "id": 4,
+    "x": 156,
+    "y": 500
+   },
+   {
+    "id": 5,
+    "x": 230,
+    "y": 416
+   },
+   {
+    "id": 6,
+    "x": 130,
+    "y": 358
+   },
+   {
+    "id": 7,
+    "x": 230,
+    "y": 358
+   },
+   {
+    "id": 8,
+    "x": 130,
+    "y": 300
+   },
+   {
+    "id": 9,
+    "x": 230,
+    "y": 300
+   },
+   {
+    "id": 10,
+    "x": 130,
+    "y": 242
+   },
+   {
+    "id": 11,
+    "x": 230,
+    "y": 242
+   },
+   {
+    "id": 12,
+    "x": 130,
+    "y": 184
+   },
+   {
+    "id": 13,
+    "x": 230,
+    "y": 184
+   },
+   {
+    "id": 14,
+    "x": 130,
+    "y": 126
+   },
+   {
+    "id": 15,
+    "x": 212,
+    "y": 50
+   },
+   {
+    "id": 16,
+    "x": 270,
+    "y": 50
+   },
+   {
+    "id": 17,
+    "x": 270,
+    "y": 150
+   },
+   {
+    "id": 18,
+    "x": 328,
+    "y": 50
+   },
+   {
+    "id": 19,
+    "x": 328,
+    "y": 150
+   },
+   {
+    "id": 20,
+    "x": 386,
+    "y": 50
+   },
+   {
+    "id": 21,
+    "x": 470,
+    "y": 124
+   },
+   {
+    "id": 22,
+    "x": 470,
+    "y": 182
+   },
+   {
+    "id": 23,
+    "x": 370,
+    "y": 182
+   },
+   {
+    "id": 24,
+    "x": 470,
+    "y": 240
+   },
+   {
+    "id": 25,
+    "x": 370,
+    "y": 240
+   },
+   {
+    "id": 26,
+    "x": 470,
+    "y": 298
+   },
+   {
+    "id": 27,
+    "x": 370,
+    "y": 298
+   },
+   {
+    "id": 28,
+    "x": 470,
+    "y": 356
+   },
+   {
+    "id": 29,
+    "x": 370,
+    "y": 356
+   },
+   {
+    "id": 30,
+    "x": 370,
+    "y": 414
+   },
+   {
+    "id": 31,
+    "x": 452,
+    "y": 490
+   },
+   {
+    "id": 32,
+    "x": 510,
+    "y": 390
+   },
+   {
+    "id": 33,
+    "x": 510,
+    "y": 490
+   },
+   {
+    "id": 34,
+    "x": 568,
+    "y": 390
+   },
+   {
+    "id": 35,
+    "x": 568,
+    "y": 490
+   },
+   {
+    "id": 36,
+    "x": 626,
+    "y": 390
+   },
+   {
+    "id": 37,
+    "x": 626,
+    "y": 490
+   },
+   {
+    "id": 38,
+    "x": 730,
+    "y": 436
+   },
+   {
+    "id": 39,
+    "x": 730,
+    "y": 378
+   },
+   {
+    "id": 40,
+    "x": 630,
+    "y": 320
+   },
+   {
+    "id": 41,
+    "x": 730,
+    "y": 320
+   },
+   {
+    "id": 42,
+    "x": 630,
+    "y": 262
+   },
+   {
+    "id": 43,
+    "x": 730,
+    "y": 262
+   },
+   {
+    "id": 44,
+    "x": 630,
+    "y": 204
+   },
+   {
+    "id": 45,
+    "x": 730,
+    "y": 204
+   },
+   {
+    "id": 46,
+    "x": 630,
+    "y": 146
+   },
+   {
+    "id": 47,
+    "x": 730,
+    "y": 146
+   },
+   {
+    "id": 48,
+    "x": 692,
+    "y": 50
+   },
+   {
+    "id": 49,
+    "x": 750,
+    "y": 50
+   },
+   {
+    "id": 50,
+    "x": 808,
+    "y": 50
+   },
+   {
+    "id": 51,
+    "x": 808,
+    "y": 150
+   },
+   {
+    "id": 52,
+    "x": 866,
+    "y": 50
+   },
+   {
+    "id": 53,
+    "x": 866,
+    "y": 150
+   },
+   {
+    "id": 54,
+    "x": 924,
+    "y": 50
+   },
+   {
+    "id": 55,
+    "x": 924,
+    "y": 150
+   }
+  ],
+  [
+   {
+    "id": 0,
+    "x": 40,
+    "y": 220
+   },
+   {
+    "id": 1,
+    "x": 40,
+    "y": 320
+   },
+   {
+    "id": 2,
+    "x": 98,
+    "y": 220
+   },
+   {
+    "id": 3,
+    "x": 98,
+    "y": 320
+   },
+   {
+    "id": 4,
+    "x": 156,
+    "y": 220
+   },
+   {
+    "id": 5,
+    "x": 156,
+    "y": 320
+   },
+   {
+    "id": 6,
+    "x": 214,
+    "y": 220
+   },
+   {
+    "id": 7,
+    "x": 214,
+    "y": 320
+   },
+   {
+    "id": 8,
+    "x": 272,
+    "y": 220
+   },
+   {
+    "id": 9,
+    "x": 272,
+    "y": 320
+   },
+   {
+    "id": 10,
+    "x": 370,
+    "y": 260
+   },
+   {
+    "id": 11,
+    "x": 370,
+    "y": 202
+   },
+   {
+    "id": 12,
+    "x": 270,
+    "y": 144
+   },
+   {
+    "id": 13,
+    "x": 370,
+    "y": 144
+   },
+   {
+    "id": 14,
+    "x": 270,
+    "y": 86
+   },
+   {
+    "id": 15,
+    "x": 372,
+    "y": 30
+   },
+   {
+    "id": 16,
+    "x": 430,
+    "y": 30
+   },
+   {
+    "id": 17,
+    "x": 430,
+    "y": 130
+   },
+   {
+    "id": 18,
+    "x": 488,
+    "y": 30
+   },
+   {
+    "id": 19,
+    "x": 488,
+    "y": 130
+   },
+   {
+    "id": 20,
+    "x": 546,
+    "y": 30
+   },
+   {
+    "id": 21,
+    "x": 546,
+    "y": 130
+   },
+   {
+    "id": 22,
+    "x": 604,
+    "y": 30
+   },
+   {
+    "id": 23,
+    "x": 604,
+    "y": 130
+   },
+   {
+    "id": 24,
+    "x": 690,
+    "y": 102
+   },
+   {
+    "id": 25,
+    "x": 690,
+    "y": 160
+   },
+   {
+    "id": 26,
+    "x": 690,
+    "y": 218
+   },
+   {
+    "id": 27,
+    "x": 590,
+    "y": 218
+   },
+   {
+    "id": 28,
+    "x": 690,
+    "y": 276
+   },
+   {
+    "id": 29,
+    "x": 590,
+    "y": 276
+   },
+   {
+    "id": 30,
+    "x": 690,
+    "y": 334
+   },
+   {
+    "id": 31,
+    "x": 590,
+    "y": 334
+   },
+   {
+    "id": 32,
+    "x": 690,
+    "y": 392
+   },
+   {
+    "id": 33,
+    "x": 590,
+    "y": 392
+   },
+   {
+    "id": 34,
+    "x": 590,
+    "y": 450
+   },
+   {
+    "id": 35,
+    "x": 688,
+    "y": 510
+   },
+   {
+    "id": 36,
+    "x": 746,
+    "y": 410
+   },
+   {
+    "id": 37,
+    "x": 746,
+    "y": 510
+   },
+   {
+    "id": 38,
+    "x": 804,
+    "y": 410
+   },
+   {
+    "id": 39,
+    "x": 804,
+    "y": 510
+   },
+   {
+    "id": 40,
+    "x": 862,
+    "y": 410
+   },
+   {
+    "id": 41,
+    "x": 862,
+    "y": 510
+   },
+   {
+    "id": 42,
+    "x": 920,
+    "y": 410
+   },
+   {
+    "id": 43,
+    "x": 920,
+    "y": 510
+   }
+  ]
+ ],
+ "campaign": [
+  {
+   "race": "biological",
+   "seed": 13,
+   "depth": 0,
+   "kind": "battle",
+   "roster": [
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "swarmling",
+    "swarmling",
+    "swarmling"
+   ],
+   "result": {
+    "won": true,
+    "breached": 5,
+    "spawned": 10,
+    "killed": 5,
+    "towersDestroyed": 1,
+    "time": 44.6
+   }
+  },
+  {
+   "race": "biological",
+   "seed": 26,
+   "depth": 2,
+   "kind": "elite",
+   "roster": [
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute"
+   ],
+   "result": {
+    "won": false,
+    "breached": 6,
+    "spawned": 16,
+    "killed": 10,
+    "towersDestroyed": 3,
+    "time": 53.1333
+   }
+  },
+  {
+   "race": "biological",
+   "seed": 39,
+   "depth": 3,
+   "kind": "battle",
+   "roster": [
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute"
+   ],
+   "result": {
+    "won": true,
+    "breached": 8,
+    "spawned": 18,
+    "killed": 10,
+    "towersDestroyed": 2,
+    "time": 51.7667
+   }
+  },
+  {
+   "race": "biological",
+   "seed": 52,
+   "depth": 4,
+   "kind": "boss",
+   "roster": [
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute",
+    "swarmling",
+    "brute"
+   ],
+   "result": {
+    "won": false,
+    "breached": 9,
+    "spawned": 26,
+    "killed": 17,
+    "towersDestroyed": 5,
+    "time": 79
+   }
+  },
+  {
+   "race": "adaptable",
+   "seed": 13,
+   "depth": 0,
+   "kind": "battle",
+   "roster": [
+    "morph",
+    "splitter",
+    "morph",
+    "splitter",
+    "morph",
+    "splitter"
+   ],
+   "result": {
+    "won": true,
+    "breached": 8,
+    "spawned": 9,
+    "killed": 1,
+    "towersDestroyed": 3,
+    "time": 58.7
+   }
+  },
+  {
+   "race": "adaptable",
+   "seed": 26,
+   "depth": 2,
+   "kind": "elite",
+   "roster": [
+    "morph",
+    "splitter",
+    "morph",
+    "splitter",
+    "morph",
+    "splitter",
+    "morph",
+    "splitter",
+    "morph",
+    "splitter",
+    "morph",
+    "splitter"
+   ],
+   "result": {
+    "won": false,
+    "breached": 5,
+    "spawned": 18,
+    "killed": 13,
+    "towersDestroyed": 7,
+    "time": 54.0333
+   }
+  },
+  {
+   "race": "adaptable",
+   "seed": 39,
+   "depth": 3,
+   "kind": "battle",
+   "roster": [
+    "morph",
+    "splitter",
+    "morph",
+    "splitter",
+    "morph",
+    "splitter",
+    "morph",
+    "splitter",
+    "morph",
+    "splitter",
+    "morph",
+    "splitter",
+    "morph",
+    "morph"
+   ],
+   "result": {
+    "won": true,
+    "breached": 9,
+    "spawned": 20,
+    "killed": 11,
+    "towersDestroyed": 4,
+    "time": 48.8333
+   }
+  },
+  {
+   "race": "adaptable",
+   "seed": 52,
+   "depth": 4,
+   "kind": "boss",
+   "roster": [
+    "morph",
+    "splitter",
+    "morph",
+    "splitter",
+    "morph",
+    "splitter",
+    "morph",
+    "splitter",
+    "morph",
+    "splitter",
+    "morph",
+    "splitter",
+    "morph",
+    "splitter",
+    "morph",
+    "splitter",
+    "morph",
+    "splitter",
+    "morph",
+    "splitter"
+   ],
+   "result": {
+    "won": false,
+    "breached": 0,
+    "spawned": 30,
+    "killed": 30,
+    "towersDestroyed": 5,
+    "time": 63.2
+   }
+  },
+  {
+   "race": "technological",
+   "seed": 13,
+   "depth": 0,
+   "kind": "battle",
+   "roster": [
+    "drone",
+    "aegis",
+    "drone",
+    "aegis",
+    "drone",
+    "aegis"
+   ],
+   "result": {
+    "won": true,
+    "breached": 4,
+    "spawned": 6,
+    "killed": 2,
+    "towersDestroyed": 3,
+    "time": 59.5
+   }
+  },
+  {
+   "race": "technological",
+   "seed": 26,
+   "depth": 2,
+   "kind": "elite",
+   "roster": [
+    "drone",
+    "aegis",
+    "drone",
+    "aegis",
+    "drone",
+    "aegis",
+    "drone",
+    "aegis",
+    "drone",
+    "aegis",
+    "drone",
+    "aegis"
+   ],
+   "result": {
+    "won": false,
+    "breached": 0,
+    "spawned": 12,
+    "killed": 12,
+    "towersDestroyed": 5,
+    "time": 56.3333
+   }
+  },
+  {
+   "race": "technological",
+   "seed": 39,
+   "depth": 3,
+   "kind": "battle",
+   "roster": [
+    "drone",
+    "aegis",
+    "drone",
+    "aegis",
+    "drone",
+    "aegis",
+    "drone",
+    "aegis",
+    "drone",
+    "aegis",
+    "drone",
+    "aegis",
+    "drone",
+    "drone",
+    "drone"
+   ],
+   "result": {
+    "won": false,
+    "breached": 0,
+    "spawned": 15,
+    "killed": 15,
+    "towersDestroyed": 5,
+    "time": 64.9667
+   }
+  },
+  {
+   "race": "technological",
+   "seed": 52,
+   "depth": 4,
+   "kind": "boss",
+   "roster": [
+    "drone",
+    "aegis",
+    "drone",
+    "aegis",
+    "drone",
+    "aegis",
+    "drone",
+    "aegis",
+    "drone",
+    "aegis",
+    "drone",
+    "aegis",
+    "drone",
+    "aegis",
+    "drone",
+    "aegis",
+    "drone",
+    "aegis",
+    "drone",
+    "aegis"
+   ],
+   "result": {
+    "won": false,
+    "breached": 0,
+    "spawned": 20,
+    "killed": 20,
+    "towersDestroyed": 4,
+    "time": 59.9333
+   }
+  }
+ ],
+ "ai": [
+  {
+   "difficulty": "easy",
+   "req": {
+    "attackerRace": "biological",
+    "seed": 1070,
+    "tier": "standard",
+    "template": 2,
+    "scouting": "sample-bio-rush"
+   },
+   "towers": [
+    {
+     "slot": 0,
+     "type": "pulse",
+     "level": 1
+    },
+    {
+     "slot": 54,
+     "type": "pulse",
+     "level": 1
+    },
+    {
+     "slot": 18,
+     "type": "mortar",
+     "level": 1
+    },
+    {
+     "slot": 21,
+     "type": "pulse",
+     "level": 1
+    },
+    {
+     "slot": 23,
+     "type": "gun",
+     "level": 1
+    },
+    {
+     "slot": 12,
+     "type": "pulse",
+     "level": 1
+    },
+    {
+     "slot": 34,
+     "type": "gun",
+     "level": 1
+    }
+   ],
+   "graphTypes": []
+  },
+  {
+   "difficulty": "easy",
+   "req": {
+    "attackerRace": "adaptable",
+    "seed": 1063,
+    "tier": "standard",
+    "template": 1,
+    "scouting": "sample-ad-split"
+   },
+   "towers": [
+    {
+     "slot": 34,
+     "type": "frost",
+     "level": 1
+    },
+    {
+     "slot": 20,
+     "type": "gun",
+     "level": 1
+    },
+    {
+     "slot": 31,
+     "type": "frost",
+     "level": 1
+    },
+    {
+     "slot": 5,
+     "type": "flame",
+     "level": 1
+    },
+    {
+     "slot": 24,
+     "type": "flame",
+     "level": 1
+    },
+    {
+     "slot": 54,
+     "type": "gun",
+     "level": 1
+    },
+    {
+     "slot": 48,
+     "type": "tesla",
+     "level": 1
+    },
+    {
+     "slot": 46,
+     "type": "gun",
+     "level": 1
+    }
+   ],
+   "graphTypes": []
+  },
+  {
+   "difficulty": "easy",
+   "req": {
+    "attackerRace": "technological",
+    "seed": 1091,
+    "tier": "standard",
+    "template": 1,
+    "scouting": "sample-tech-shield"
+   },
+   "towers": [
+    {
+     "slot": 47,
+     "type": "frost",
+     "level": 1
+    },
+    {
+     "slot": 11,
+     "type": "pulse",
+     "level": 1
+    },
+    {
+     "slot": 26,
+     "type": "frost",
+     "level": 1
+    },
+    {
+     "slot": 66,
+     "type": "gun",
+     "level": 1
+    },
+    {
+     "slot": 22,
+     "type": "flame",
+     "level": 1
+    },
+    {
+     "slot": 27,
+     "type": "gun",
+     "level": 1
+    },
+    {
+     "slot": 30,
+     "type": "mortar",
+     "level": 1
+    },
+    {
+     "slot": 4,
+     "type": "gun",
+     "level": 1
+    }
+   ],
+   "graphTypes": []
+  },
+  {
+   "difficulty": "normal",
+   "req": {
+    "attackerRace": "biological",
+    "seed": 1070,
+    "tier": "standard",
+    "template": 2,
+    "scouting": "sample-bio-rush"
+   },
+   "towers": [
+    {
+     "slot": 47,
+     "type": "frost",
+     "level": 1
+    },
+    {
+     "slot": 36,
+     "type": "gun",
+     "level": 1
+    },
+    {
+     "slot": 28,
+     "type": "frost",
+     "level": 1
+    },
+    {
+     "slot": 34,
+     "type": "mortar",
+     "level": 2,
+     "path": "a"
+    },
+    {
+     "slot": 51,
+     "type": "mortar",
+     "level": 2,
+     "path": "a"
+    },
+    {
+     "slot": 49,
+     "type": "flame",
+     "level": 2,
+     "path": "a"
+    },
+    {
+     "slot": 45,
+     "type": "mortar",
+     "level": 1
+    }
+   ],
+   "graphTypes": []
+  },
+  {
+   "difficulty": "normal",
+   "req": {
+    "attackerRace": "adaptable",
+    "seed": 1063,
+    "tier": "standard",
+    "template": 1,
+    "scouting": "sample-ad-split"
+   },
+   "towers": [
+    {
+     "slot": 48,
+     "type": "tesla",
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "slot": 44,
+     "type": "tesla",
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "slot": 27,
+     "type": "gun",
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "slot": 72,
+     "type": "flame",
+     "level": 1
+    },
+    {
+     "slot": 31,
+     "type": "frost",
+     "level": 1
+    },
+    {
+     "slot": 73,
+     "type": "flame",
+     "level": 1
+    },
+    {
+     "slot": 62,
+     "type": "flame",
+     "level": 1
+    },
+    {
+     "slot": 52,
+     "type": "gun",
+     "level": 1
+    }
+   ],
+   "graphTypes": []
+  },
+  {
+   "difficulty": "normal",
+   "req": {
+    "attackerRace": "technological",
+    "seed": 1091,
+    "tier": "standard",
+    "template": 1,
+    "scouting": "sample-tech-shield"
+   },
+   "towers": [
+    {
+     "slot": 48,
+     "type": "pulse",
+     "level": 2,
+     "path": "a"
+    },
+    {
+     "slot": 44,
+     "type": "pulse",
+     "level": 2,
+     "path": "a"
+    },
+    {
+     "slot": 72,
+     "type": "pulse",
+     "level": 1
+    },
+    {
+     "slot": 73,
+     "type": "flame",
+     "level": 1
+    },
+    {
+     "slot": 70,
+     "type": "pulse",
+     "level": 1
+    },
+    {
+     "slot": 27,
+     "type": "tesla",
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "slot": 62,
+     "type": "flame",
+     "level": 1
+    }
+   ],
+   "graphTypes": []
+  },
+  {
+   "difficulty": "hard",
+   "req": {
+    "attackerRace": "biological",
+    "seed": 1070,
+    "tier": "standard",
+    "template": 2,
+    "scouting": "sample-bio-rush"
+   },
+   "towers": [
+    {
+     "slot": 47,
+     "type": "frost",
+     "level": 2,
+     "path": "a"
+    },
+    {
+     "slot": 36,
+     "type": "gun",
+     "level": 2,
+     "path": "a"
+    },
+    {
+     "slot": 28,
+     "type": "pulse",
+     "level": 1
+    },
+    {
+     "slot": 34,
+     "type": "mortar",
+     "level": 2,
+     "path": "a"
+    },
+    {
+     "slot": 51,
+     "type": "mortar",
+     "level": 2,
+     "path": "a"
+    },
+    {
+     "slot": 49,
+     "type": "flame",
+     "level": 2,
+     "path": "a"
+    }
+   ],
+   "graphTypes": [
+    "frost",
+    "gun",
+    "pulse",
+    "mortar",
+    "flame"
+   ]
+  },
+  {
+   "difficulty": "hard",
+   "req": {
+    "attackerRace": "adaptable",
+    "seed": 1063,
+    "tier": "standard",
+    "template": 1,
+    "scouting": "sample-ad-split"
+   },
+   "towers": [
+    {
+     "slot": 48,
+     "type": "tesla",
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "slot": 44,
+     "type": "tesla",
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "slot": 27,
+     "type": "gun",
+     "level": 2,
+     "path": "b"
+    },
+    {
+     "slot": 72,
+     "type": "flame",
+     "level": 2,
+     "path": "a"
+    },
+    {
+     "slot": 31,
+     "type": "frost",
+     "level": 1
+    },
+    {
+     "slot": 73,
+     "type": "flame",
+     "level": 1
+    },
+    {
+     "slot": 62,
+     "type": "flame",
+     "level": 1
+    }
+   ],
+   "graphTypes": [
+    "tesla",
+    "gun",
+    "flame",
+    "frost"
+   ]
+  },
+  {
+   "difficulty": "hard",
+   "req": {
+    "attackerRace": "technological",
+    "seed": 1091,
+    "tier": "standard",
+    "template": 1,
+    "scouting": "sample-tech-shield"
+   },
+   "towers": [
+    {
+     "slot": 48,
+     "type": "pulse",
+     "level": 2,
+     "path": "a"
+    },
+    {
+     "slot": 44,
+     "type": "pulse",
+     "level": 2,
+     "path": "a"
+    },
+    {
+     "slot": 72,
+     "type": "pulse",
+     "level": 2,
+     "path": "a"
+    },
+    {
+     "slot": 73,
+     "type": "flame",
+     "level": 1
+    },
+    {
+     "slot": 70,
+     "type": "pulse",
+     "level": 2,
+     "path": "a"
+    },
+    {
+     "slot": 27,
+     "type": "tesla",
+     "level": 1
+    }
+   ],
+   "graphTypes": [
+    "pulse",
+    "flame",
+    "tesla"
+   ]
+  }
+ ],
+ "swarms": [
+  {
+   "difficulty": "easy",
+   "attackerRace": "biological",
+   "swarm": "sample-bio-rush",
+   "seed": 278227859,
+   "result": {
+    "won": true,
+    "breached": 11,
+    "spawned": 26,
+    "killed": 15,
+    "towersDestroyed": 2,
+    "time": 55.2333
+   }
+  },
+  {
+   "difficulty": "easy",
+   "attackerRace": "biological",
+   "swarm": "sample-bio-brood",
+   "seed": 3135743829,
+   "result": {
+    "won": true,
+    "breached": 23,
+    "spawned": 28,
+    "killed": 5,
+    "towersDestroyed": 7,
+    "time": 72.2667
+   }
+  },
+  {
+   "difficulty": "easy",
+   "attackerRace": "adaptable",
+   "swarm": "sample-ad-split",
+   "seed": 2709445155,
+   "result": {
+    "won": true,
+    "breached": 21,
+    "spawned": 22,
+    "killed": 1,
+    "towersDestroyed": 8,
+    "time": 64.2
+   }
+  },
+  {
+   "difficulty": "easy",
+   "attackerRace": "adaptable",
+   "swarm": "sample-ad-chimera",
+   "seed": 408340554,
+   "result": {
+    "won": true,
+    "breached": 18,
+    "spawned": 21,
+    "killed": 3,
+    "towersDestroyed": 8,
+    "time": 85.8667
+   }
+  },
+  {
+   "difficulty": "easy",
+   "attackerRace": "technological",
+   "swarm": "sample-tech-shield",
+   "seed": 1109844479,
+   "result": {
+    "won": true,
+    "breached": 15,
+    "spawned": 16,
+    "killed": 1,
+    "towersDestroyed": 8,
+    "time": 67.8333
+   }
+  },
+  {
+   "difficulty": "easy",
+   "attackerRace": "technological",
+   "swarm": "sample-tech-emp",
+   "seed": 1353484600,
+   "result": {
+    "won": true,
+    "breached": 11,
+    "spawned": 13,
+    "killed": 2,
+    "towersDestroyed": 8,
+    "time": 74.8333
+   }
+  },
+  {
+   "difficulty": "normal",
+   "attackerRace": "biological",
+   "swarm": "sample-bio-rush",
+   "seed": 278227859,
+   "result": {
+    "won": false,
+    "breached": 5,
+    "spawned": 26,
+    "killed": 21,
+    "towersDestroyed": 0,
+    "time": 60.8667
+   }
+  },
+  {
+   "difficulty": "normal",
+   "attackerRace": "biological",
+   "swarm": "sample-bio-brood",
+   "seed": 3135743829,
+   "result": {
+    "won": false,
+    "breached": 3,
+    "spawned": 28,
+    "killed": 25,
+    "towersDestroyed": 5,
+    "time": 73.8333
+   }
+  },
+  {
+   "difficulty": "normal",
+   "attackerRace": "adaptable",
+   "swarm": "sample-ad-split",
+   "seed": 2709445155,
+   "result": {
+    "won": true,
+    "breached": 11,
+    "spawned": 22,
+    "killed": 11,
+    "towersDestroyed": 8,
+    "time": 71.1
+   }
+  },
+  {
+   "difficulty": "normal",
+   "attackerRace": "adaptable",
+   "swarm": "sample-ad-chimera",
+   "seed": 408340554,
+   "result": {
+    "won": false,
+    "breached": 3,
+    "spawned": 17,
+    "killed": 14,
+    "towersDestroyed": 8,
+    "time": 123.7667
+   }
+  },
+  {
+   "difficulty": "normal",
+   "attackerRace": "technological",
+   "swarm": "sample-tech-shield",
+   "seed": 1109844479,
+   "result": {
+    "won": false,
+    "breached": 0,
+    "spawned": 16,
+    "killed": 16,
+    "towersDestroyed": 0,
+    "time": 32.4
+   }
+  },
+  {
+   "difficulty": "normal",
+   "attackerRace": "technological",
+   "swarm": "sample-tech-emp",
+   "seed": 1353484600,
+   "result": {
+    "won": false,
+    "breached": 7,
+    "spawned": 13,
+    "killed": 6,
+    "towersDestroyed": 7,
+    "time": 105.1333
+   }
+  },
+  {
+   "difficulty": "hard",
+   "attackerRace": "biological",
+   "swarm": "sample-bio-rush",
+   "seed": 278227859,
+   "result": {
+    "won": false,
+    "breached": 5,
+    "spawned": 26,
+    "killed": 21,
+    "towersDestroyed": 1,
+    "time": 62
+   }
+  },
+  {
+   "difficulty": "hard",
+   "attackerRace": "biological",
+   "swarm": "sample-bio-brood",
+   "seed": 3135743829,
+   "result": {
+    "won": false,
+    "breached": 2,
+    "spawned": 28,
+    "killed": 26,
+    "towersDestroyed": 4,
+    "time": 75.3333
+   }
+  },
+  {
+   "difficulty": "hard",
+   "attackerRace": "adaptable",
+   "swarm": "sample-ad-split",
+   "seed": 2709445155,
+   "result": {
+    "won": true,
+    "breached": 12,
+    "spawned": 22,
+    "killed": 10,
+    "towersDestroyed": 7,
+    "time": 68.5
+   }
+  },
+  {
+   "difficulty": "hard",
+   "attackerRace": "adaptable",
+   "swarm": "sample-ad-chimera",
+   "seed": 408340554,
+   "result": {
+    "won": false,
+    "breached": 5,
+    "spawned": 16,
+    "killed": 11,
+    "towersDestroyed": 7,
+    "time": 102.2333
+   }
+  },
+  {
+   "difficulty": "hard",
+   "attackerRace": "technological",
+   "swarm": "sample-tech-shield",
+   "seed": 1109844479,
+   "result": {
+    "won": true,
+    "breached": 9,
+    "spawned": 16,
+    "killed": 7,
+    "towersDestroyed": 6,
+    "time": 70.7333
+   }
+  },
+  {
+   "difficulty": "hard",
+   "attackerRace": "technological",
+   "swarm": "sample-tech-emp",
+   "seed": 1353484600,
+   "result": {
+    "won": false,
+    "breached": 7,
+    "spawned": 13,
+    "killed": 6,
+    "towersDestroyed": 6,
+    "time": 99
+   }
+  }
+ ],
+ "pairSeed": [
+  [
+   1,
+   "sample-bio-rush",
+   1648038970
+  ],
+  [
+   123456,
+   "abc",
+   4244670155
+  ]
+ ],
+ "fnv": [
+  [
+   "hello",
+   "4f9f2cab"
+  ],
+  [
+   "{\"a\":1}",
+   "8b9e4511"
+  ]
+ ]
+}

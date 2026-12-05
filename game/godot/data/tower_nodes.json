@@ -1,0 +1,695 @@
+{
+ "domain": "tower",
+ "nodes": [
+  {
+   "type": "root",
+   "category": "root",
+   "label": "Tower Brain",
+   "description": "Targeting decision of this tower each tick.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "in",
+      "kind": "action",
+      "label": "decision"
+     }
+    ]
+   },
+   "outputs": [],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "selector",
+   "category": "flow",
+   "label": "Priority Selector",
+   "description": "Tries branches top to bottom; the first valid branch wins (gambit order).",
+   "params": [
+    {
+     "key": "slots",
+     "label": "slots",
+     "kind": "number",
+     "min": 1,
+     "max": 8,
+     "step": 1,
+     "default": 3
+    }
+   ],
+   "inputs": {
+    "dynamic": "selector"
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "and",
+   "category": "logic",
+   "label": "AND",
+   "description": "True if both inputs are true.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "a",
+      "kind": "bool",
+      "label": "a"
+     },
+     {
+      "id": "b",
+      "kind": "bool",
+      "label": "b"
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "or",
+   "category": "logic",
+   "label": "OR",
+   "description": "True if either input is true.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "a",
+      "kind": "bool",
+      "label": "a"
+     },
+     {
+      "id": "b",
+      "kind": "bool",
+      "label": "b"
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": true
+  },
+  {
+   "type": "not",
+   "category": "logic",
+   "label": "NOT",
+   "description": "Inverts its input.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "a",
+      "kind": "bool",
+      "label": "a"
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": true
+  },
+  {
+   "type": "always",
+   "category": "condition",
+   "label": "Always",
+   "description": "Always true.",
+   "params": [],
+   "inputs": {
+    "list": []
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "enemiesAtLeast",
+   "category": "condition",
+   "label": "Enemies ≥ N",
+   "description": "At least N attackers in range.",
+   "params": [
+    {
+     "key": "n",
+     "label": "N",
+     "kind": "number",
+     "min": 1,
+     "max": 20,
+     "step": 1,
+     "default": 3
+    }
+   ],
+   "inputs": {
+    "list": []
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "towerHpBelow",
+   "category": "condition",
+   "label": "Tower HP <",
+   "description": "This tower is damaged below HP %.",
+   "params": [
+    {
+     "key": "pct",
+     "label": "HP %",
+     "kind": "number",
+     "min": 1,
+     "max": 100,
+     "step": 1,
+     "default": 50
+    }
+   ],
+   "inputs": {
+    "list": []
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "healerInRange",
+   "category": "condition",
+   "label": "Healer in range",
+   "description": "A unit with the Heal ability is in range.",
+   "params": [],
+   "inputs": {
+    "list": []
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "shieldedInRange",
+   "category": "condition",
+   "label": "Shielded in range",
+   "description": "A shielded unit is in range.",
+   "params": [],
+   "inputs": {
+    "list": []
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "clusterAtLeast",
+   "category": "condition",
+   "label": "Cluster ≥ N",
+   "description": "Some unit in range has ≥ N others within radius.",
+   "params": [
+    {
+     "key": "n",
+     "label": "N",
+     "kind": "number",
+     "min": 1,
+     "max": 20,
+     "step": 1,
+     "default": 4
+    },
+    {
+     "key": "range",
+     "label": "range",
+     "kind": "number",
+     "min": 10,
+     "max": 400,
+     "step": 10,
+     "default": 50
+    }
+   ],
+   "inputs": {
+    "list": []
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "attackerRaceIs",
+   "category": "condition",
+   "label": "Attacker race is",
+   "description": "The attacking swarm is of this race.",
+   "params": [
+    {
+     "key": "race",
+     "label": "race",
+     "kind": "select",
+     "options": [
+      "biological",
+      "adaptable",
+      "technological"
+     ],
+     "default": "biological"
+    }
+   ],
+   "inputs": {
+    "list": []
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "leakImminent",
+   "category": "condition",
+   "label": "Leak imminent",
+   "description": "Lead unit in range is within distance of the breach.",
+   "params": [
+    {
+     "key": "range",
+     "label": "range",
+     "kind": "number",
+     "min": 10,
+     "max": 400,
+     "step": 10,
+     "default": 200
+    }
+   ],
+   "inputs": {
+    "list": []
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "unitTypeInRange",
+   "category": "condition",
+   "label": "Unit type in range",
+   "description": "A unit of this type is in range.",
+   "params": [
+    {
+     "key": "unit",
+     "label": "unit",
+     "kind": "select",
+     "options": [
+      "swarmling",
+      "brute",
+      "broodmother",
+      "morph",
+      "splitter",
+      "chimera",
+      "drone",
+      "aegis",
+      "disruptor"
+     ],
+     "default": "brute"
+    }
+   ],
+   "inputs": {
+    "list": []
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "chance",
+   "category": "condition",
+   "label": "Chance %",
+   "description": "Random roll each tick (seeded).",
+   "params": [
+    {
+     "key": "pct",
+     "label": "chance %",
+     "kind": "number",
+     "min": 1,
+     "max": 100,
+     "step": 1,
+     "default": 25
+    }
+   ],
+   "inputs": {
+    "list": []
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "targetFirst",
+   "category": "action",
+   "label": "Target First",
+   "description": "Unit furthest along the path.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "when",
+      "kind": "bool",
+      "label": "when",
+      "optional": true
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "targetLast",
+   "category": "action",
+   "label": "Target Last",
+   "description": "Unit least far along the path.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "when",
+      "kind": "bool",
+      "label": "when",
+      "optional": true
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "targetLowestHp",
+   "category": "action",
+   "label": "Focus Lowest HP",
+   "description": "Finish off the weakest unit in range.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "when",
+      "kind": "bool",
+      "label": "when",
+      "optional": true
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "targetHighestHp",
+   "category": "action",
+   "label": "Focus Highest HP",
+   "description": "Grind down the tankiest unit in range.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "when",
+      "kind": "bool",
+      "label": "when",
+      "optional": true
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "targetHealer",
+   "category": "action",
+   "label": "Prioritise Healers",
+   "description": "Shoot units that can heal.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "when",
+      "kind": "bool",
+      "label": "when",
+      "optional": true
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "targetShielded",
+   "category": "action",
+   "label": "Prioritise Shielded",
+   "description": "Shoot shielded units first.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "when",
+      "kind": "bool",
+      "label": "when",
+      "optional": true
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "targetUnitType",
+   "category": "action",
+   "label": "Target Unit Type",
+   "description": "Shoot a specific unit type.",
+   "params": [
+    {
+     "key": "unit",
+     "label": "unit",
+     "kind": "select",
+     "options": [
+      "swarmling",
+      "brute",
+      "broodmother",
+      "morph",
+      "splitter",
+      "chimera",
+      "drone",
+      "aegis",
+      "disruptor"
+     ],
+     "default": "brute"
+    }
+   ],
+   "inputs": {
+    "list": [
+     {
+      "id": "when",
+      "kind": "bool",
+      "label": "when",
+      "optional": true
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "targetCluster",
+   "category": "action",
+   "label": "Target Densest",
+   "description": "Shoot the unit with most neighbours (great for splash/chain).",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "when",
+      "kind": "bool",
+      "label": "when",
+      "optional": true
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "overcharge",
+   "category": "action",
+   "label": "Overcharge",
+   "description": "Double fire rate for 3 s (12 s cooldown).",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "when",
+      "kind": "bool",
+      "label": "when",
+      "optional": true
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "overcharge",
+   "locked": false
+  },
+  {
+   "type": "holdFire",
+   "category": "action",
+   "label": "Hold Fire",
+   "description": "Do not shoot this tick.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "when",
+      "kind": "bool",
+      "label": "when",
+      "optional": true
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  }
+ ]
+}

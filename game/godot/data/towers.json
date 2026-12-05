@@ -1,0 +1,290 @@
+{
+ "maxTier": 3,
+ "tierScale": 0.2,
+ "costTier2": 0.8,
+ "costTier3": 1.2,
+ "order": [
+  "gun",
+  "flame",
+  "tesla",
+  "frost",
+  "pulse",
+  "mortar"
+ ],
+ "towers": {
+  "gun": {
+   "type": "gun",
+   "name": "Gatling",
+   "role": "Reliable single-target kinetic DPS.",
+   "color": "#b0bec5",
+   "cost": 50,
+   "damageType": "kinetic",
+   "damage": 9,
+   "range": 110,
+   "cd": 0.45,
+   "hp": 220,
+   "splash": 0,
+   "chain": 0,
+   "slow": 0,
+   "shieldMult": 0,
+   "abilities": [
+    "overcharge"
+   ],
+   "paths": {
+    "a": {
+     "name": "Minigun",
+     "description": "Fires 40% faster.",
+     "ops": [
+      {
+       "op": "mul",
+       "stat": "cd",
+       "value": 0.6
+      }
+     ]
+    },
+    "b": {
+     "name": "Railgun",
+     "description": "Double damage, +40 range, slower.",
+     "ops": [
+      {
+       "op": "mul",
+       "stat": "damage",
+       "value": 2
+      },
+      {
+       "op": "add",
+       "stat": "range",
+       "value": 40
+      },
+      {
+       "op": "mul",
+       "stat": "cd",
+       "value": 1.3
+      }
+     ]
+    }
+   }
+  },
+  "flame": {
+   "type": "flame",
+   "name": "Flamer",
+   "role": "Short-range thermal splash. Anti-swarm.",
+   "color": "#ff7043",
+   "cost": 60,
+   "damageType": "thermal",
+   "damage": 5,
+   "range": 72,
+   "cd": 0.3,
+   "hp": 260,
+   "splash": 38,
+   "chain": 0,
+   "slow": 0,
+   "shieldMult": 0,
+   "abilities": [],
+   "paths": {
+    "a": {
+     "name": "Napalm",
+     "description": "+20 splash radius, +30% damage.",
+     "ops": [
+      {
+       "op": "add",
+       "stat": "splash",
+       "value": 20
+      },
+      {
+       "op": "mul",
+       "stat": "damage",
+       "value": 1.3
+      }
+     ]
+    },
+    "b": {
+     "name": "Inferno",
+     "description": "+25 range, +60% damage.",
+     "ops": [
+      {
+       "op": "add",
+       "stat": "range",
+       "value": 25
+      },
+      {
+       "op": "mul",
+       "stat": "damage",
+       "value": 1.6
+      }
+     ]
+    }
+   }
+  },
+  "tesla": {
+   "type": "tesla",
+   "name": "Tesla",
+   "role": "Energy that chains between clustered units. Shorts tech.",
+   "color": "#ffee58",
+   "cost": 70,
+   "damageType": "energy",
+   "damage": 17,
+   "range": 100,
+   "cd": 1.1,
+   "hp": 190,
+   "splash": 0,
+   "chain": 2,
+   "slow": 0,
+   "shieldMult": 0,
+   "abilities": [
+    "overcharge"
+   ],
+   "paths": {
+    "a": {
+     "name": "Storm Coil",
+     "description": "+2 chain jumps.",
+     "ops": [
+      {
+       "op": "add",
+       "stat": "chain",
+       "value": 2
+      }
+     ]
+    },
+    "b": {
+     "name": "Arc Lance",
+     "description": "+80% damage.",
+     "ops": [
+      {
+       "op": "mul",
+       "stat": "damage",
+       "value": 1.8
+      }
+     ]
+    }
+   }
+  },
+  "frost": {
+   "type": "frost",
+   "name": "Cryo",
+   "role": "Slows the leading unit.",
+   "color": "#80deea",
+   "cost": 45,
+   "damageType": "cold",
+   "damage": 3,
+   "range": 92,
+   "cd": 0.8,
+   "hp": 170,
+   "splash": 0,
+   "chain": 0,
+   "slow": 0.5,
+   "shieldMult": 0,
+   "abilities": [],
+   "paths": {
+    "a": {
+     "name": "Permafrost",
+     "description": "Slow strengthened to 65%.",
+     "ops": [
+      {
+       "op": "set",
+       "stat": "slow",
+       "value": 0.35
+      }
+     ]
+    },
+    "b": {
+     "name": "Shatter",
+     "description": "Triple damage.",
+     "ops": [
+      {
+       "op": "mul",
+       "stat": "damage",
+       "value": 3
+      }
+     ]
+    }
+   }
+  },
+  "pulse": {
+   "type": "pulse",
+   "name": "Shield Breaker",
+   "role": "Energy pulses that shred shields (×3 vs shields).",
+   "color": "#ea80fc",
+   "cost": 65,
+   "damageType": "energy",
+   "damage": 8,
+   "range": 90,
+   "cd": 0.6,
+   "hp": 200,
+   "splash": 0,
+   "chain": 0,
+   "slow": 0,
+   "shieldMult": 3,
+   "abilities": [
+    "overcharge"
+   ],
+   "paths": {
+    "a": {
+     "name": "Disruptor Array",
+     "description": "Shield multiplier ×5.",
+     "ops": [
+      {
+       "op": "set",
+       "stat": "shieldMult",
+       "value": 5
+      }
+     ]
+    },
+    "b": {
+     "name": "Ion Burst",
+     "description": "Pulses splash 30 px.",
+     "ops": [
+      {
+       "op": "set",
+       "stat": "splash",
+       "value": 30
+      }
+     ]
+    }
+   }
+  },
+  "mortar": {
+   "type": "mortar",
+   "name": "Mortar",
+   "role": "Long-range kinetic artillery with big splash, slow fire.",
+   "color": "#a1887f",
+   "cost": 80,
+   "damageType": "kinetic",
+   "damage": 22,
+   "range": 170,
+   "cd": 2.2,
+   "hp": 240,
+   "splash": 45,
+   "chain": 0,
+   "slow": 0,
+   "shieldMult": 0,
+   "abilities": [
+    "overcharge"
+   ],
+   "paths": {
+    "a": {
+     "name": "Cluster Shells",
+     "description": "+20 splash radius.",
+     "ops": [
+      {
+       "op": "add",
+       "stat": "splash",
+       "value": 20
+      }
+     ]
+    },
+    "b": {
+     "name": "Heavy Shells",
+     "description": "+80% damage.",
+     "ops": [
+      {
+       "op": "mul",
+       "stat": "damage",
+       "value": 1.8
+      }
+     ]
+    }
+   }
+  }
+ }
+}

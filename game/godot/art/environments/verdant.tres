@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="EnvironmentPreset" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/render/environment_preset.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+biome_name = "Verdant Highlands"
+ground_top = Color(0.3725, 0.5608, 0.2353, 1)
+ground_top_alt = Color(0.4667, 0.6510, 0.2902, 1)
+ground_side = Color(0.4784, 0.3529, 0.2627, 1)
+ground_side_dark = Color(0.2745, 0.2000, 0.1529, 1)
+trench_floor = Color(0.3529, 0.2745, 0.1961, 1)
+path_flow = Color(1.0000, 0.8000, 0.5020, 1)
+path_flow_strength = 0.25
+creep_color = Color(0.4824, 0.2471, 0.6275, 1)
+props = PackedStringArray("rock", "bush", "tree", "mushroom")
+prop_color_a = Color(0.5412, 0.5765, 0.6000, 1)
+prop_color_b = Color(0.2471, 0.4784, 0.2078, 1)
+prop_emission = Color(0.0000, 0.0000, 0.0000, 1)
+sky_top = Color(0.3647, 0.6078, 0.8392, 1)
+sky_horizon = Color(0.9020, 0.9333, 0.9412, 1)
+ambient_color = Color(0.6627, 0.7490, 0.8314, 1)
+ambient_energy = 0.6
+sun_color = Color(1.0000, 0.9412, 0.8235, 1)
+sun_energy = 1.35
+sun_pitch_deg = -47.0
+sun_yaw_deg = -38.0
+fog_color = Color(0.8275, 0.8863, 0.9255, 1)
+fog_density = 0.008
+volumetric_density = 0.01
+grade_gain = Color(1.06, 1.0, 0.92, 1)
+saturation = 1.15
+vignette = 0.4
+glow_intensity = 0.8

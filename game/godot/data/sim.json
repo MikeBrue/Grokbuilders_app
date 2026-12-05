@@ -1,0 +1,14 @@
+{
+ "dt": 0.03333333333333333,
+ "spawnGap": 0.55,
+ "maxUnits": 80,
+ "timeLimit": 240,
+ "runDepth": 5,
+ "level": {
+  "budgetBase": 150,
+  "budgetPerDepth": 65,
+  "eliteBudget": 30,
+  "bossBudget": 90,
+  "smartDepth": 5
+ }
+}

@@ -1,0 +1,7 @@
+.godot/
+*.import
+!icon.svg.import
+export/
+*.tmp
+/screenshots/tmp_*
+tests/_t.gd

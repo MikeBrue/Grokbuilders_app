@@ -1,0 +1,775 @@
+{
+ "domain": "unit",
+ "nodes": [
+  {
+   "type": "root",
+   "category": "root",
+   "label": "Brain",
+   "description": "Final decision each tick.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "in",
+      "kind": "action",
+      "label": "decision"
+     }
+    ]
+   },
+   "outputs": [],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "selector",
+   "category": "flow",
+   "label": "Priority Selector",
+   "description": "Tries branches top to bottom; the first valid branch wins (gambit order).",
+   "params": [
+    {
+     "key": "slots",
+     "label": "slots",
+     "kind": "number",
+     "min": 1,
+     "max": 8,
+     "step": 1,
+     "default": 3
+    }
+   ],
+   "inputs": {
+    "dynamic": "selector"
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "and",
+   "category": "logic",
+   "label": "AND",
+   "description": "True if both inputs are true.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "a",
+      "kind": "bool",
+      "label": "a"
+     },
+     {
+      "id": "b",
+      "kind": "bool",
+      "label": "b"
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "or",
+   "category": "logic",
+   "label": "OR",
+   "description": "True if either input is true.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "a",
+      "kind": "bool",
+      "label": "a"
+     },
+     {
+      "id": "b",
+      "kind": "bool",
+      "label": "b"
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": true
+  },
+  {
+   "type": "not",
+   "category": "logic",
+   "label": "NOT",
+   "description": "Inverts its input.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "a",
+      "kind": "bool",
+      "label": "a"
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": true
+  },
+  {
+   "type": "always",
+   "category": "condition",
+   "label": "Always",
+   "description": "Always true.",
+   "params": [],
+   "inputs": {
+    "list": []
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "selfHpBelow",
+   "category": "condition",
+   "label": "Self HP <",
+   "description": "Own HP below a percentage.",
+   "params": [
+    {
+     "key": "pct",
+     "label": "HP %",
+     "kind": "number",
+     "min": 1,
+     "max": 100,
+     "step": 1,
+     "default": 50
+    }
+   ],
+   "inputs": {
+    "list": []
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "selfHpAbove",
+   "category": "condition",
+   "label": "Self HP >",
+   "description": "Own HP above a percentage.",
+   "params": [
+    {
+     "key": "pct",
+     "label": "HP %",
+     "kind": "number",
+     "min": 1,
+     "max": 100,
+     "step": 1,
+     "default": 70
+    }
+   ],
+   "inputs": {
+    "list": []
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "towerInRange",
+   "category": "condition",
+   "label": "Tower in range",
+   "description": "A tower of this type is within range.",
+   "params": [
+    {
+     "key": "tower",
+     "label": "tower",
+     "kind": "select",
+     "options": [
+      "any",
+      "gun",
+      "flame",
+      "tesla",
+      "frost",
+      "pulse",
+      "mortar"
+     ],
+     "default": "any"
+    },
+    {
+     "key": "range",
+     "label": "range",
+     "kind": "number",
+     "min": 10,
+     "max": 400,
+     "step": 10,
+     "default": 100
+    }
+   ],
+   "inputs": {
+    "list": []
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "towersAtLeast",
+   "category": "condition",
+   "label": "Towers ≥ N",
+   "description": "At least N towers (of type) within range.",
+   "params": [
+    {
+     "key": "n",
+     "label": "N",
+     "kind": "number",
+     "min": 1,
+     "max": 10,
+     "step": 1,
+     "default": 2
+    },
+    {
+     "key": "tower",
+     "label": "tower",
+     "kind": "select",
+     "options": [
+      "any",
+      "gun",
+      "flame",
+      "tesla",
+      "frost",
+      "pulse",
+      "mortar"
+     ],
+     "default": "any"
+    },
+    {
+     "key": "range",
+     "label": "range",
+     "kind": "number",
+     "min": 10,
+     "max": 400,
+     "step": 10,
+     "default": 120
+    }
+   ],
+   "inputs": {
+    "list": []
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": true
+  },
+  {
+   "type": "allyHpBelow",
+   "category": "condition",
+   "label": "Ally HP <",
+   "description": "An ally within range is below HP %.",
+   "params": [
+    {
+     "key": "pct",
+     "label": "HP %",
+     "kind": "number",
+     "min": 1,
+     "max": 100,
+     "step": 1,
+     "default": 60
+    },
+    {
+     "key": "range",
+     "label": "range",
+     "kind": "number",
+     "min": 10,
+     "max": 400,
+     "step": 10,
+     "default": 80
+    }
+   ],
+   "inputs": {
+    "list": []
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": true
+  },
+  {
+   "type": "alliesAtLeast",
+   "category": "condition",
+   "label": "Allies ≥ N",
+   "description": "At least N allies within range.",
+   "params": [
+    {
+     "key": "n",
+     "label": "N",
+     "kind": "number",
+     "min": 1,
+     "max": 20,
+     "step": 1,
+     "default": 3
+    },
+    {
+     "key": "range",
+     "label": "range",
+     "kind": "number",
+     "min": 10,
+     "max": 400,
+     "step": 10,
+     "default": 80
+    }
+   ],
+   "inputs": {
+    "list": []
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": true
+  },
+  {
+   "type": "lastHitBy",
+   "category": "condition",
+   "label": "Last hit by",
+   "description": "Last damage taken was of this type.",
+   "params": [
+    {
+     "key": "dmg",
+     "label": "damage",
+     "kind": "select",
+     "options": [
+      "kinetic",
+      "thermal",
+      "energy",
+      "cold"
+     ],
+     "default": "thermal"
+    }
+   ],
+   "inputs": {
+    "list": []
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "nearExit",
+   "category": "condition",
+   "label": "Near exit",
+   "description": "Within distance of the breach point.",
+   "params": [
+    {
+     "key": "range",
+     "label": "range",
+     "kind": "number",
+     "min": 10,
+     "max": 400,
+     "step": 10,
+     "default": 150
+    }
+   ],
+   "inputs": {
+    "list": []
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": true
+  },
+  {
+   "type": "shieldUp",
+   "category": "condition",
+   "label": "Shielded",
+   "description": "Unit currently has a shield.",
+   "params": [],
+   "inputs": {
+    "list": []
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "chance",
+   "category": "condition",
+   "label": "Chance %",
+   "description": "Random roll each tick (seeded).",
+   "params": [
+    {
+     "key": "pct",
+     "label": "chance %",
+     "kind": "number",
+     "min": 1,
+     "max": 100,
+     "step": 1,
+     "default": 25
+    }
+   ],
+   "inputs": {
+    "list": []
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "bool",
+     "label": "out"
+    }
+   ],
+   "ability": "",
+   "locked": true
+  },
+  {
+   "type": "advance",
+   "category": "action",
+   "label": "Advance",
+   "description": "Move along the path toward the breach.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "when",
+      "kind": "bool",
+      "label": "when",
+      "optional": true
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "",
+   "locked": false
+  },
+  {
+   "type": "retreat",
+   "category": "action",
+   "label": "Retreat",
+   "description": "Back off along the path.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "when",
+      "kind": "bool",
+      "label": "when",
+      "optional": true
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "",
+   "locked": true
+  },
+  {
+   "type": "hold",
+   "category": "action",
+   "label": "Hold",
+   "description": "Stand still.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "when",
+      "kind": "bool",
+      "label": "when",
+      "optional": true
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "",
+   "locked": true
+  },
+  {
+   "type": "attack",
+   "category": "action",
+   "label": "Attack Tower",
+   "description": "Shoot/smash a tower in attack range.",
+   "params": [
+    {
+     "key": "target",
+     "label": "target",
+     "kind": "select",
+     "options": [
+      "nearest",
+      "weakest",
+      "strongest",
+      "gun",
+      "flame",
+      "tesla",
+      "frost",
+      "pulse",
+      "mortar"
+     ],
+     "default": "nearest"
+    }
+   ],
+   "inputs": {
+    "list": [
+     {
+      "id": "when",
+      "kind": "bool",
+      "label": "when",
+      "optional": true
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "attack",
+   "locked": false
+  },
+  {
+   "type": "heal",
+   "category": "action",
+   "label": "Heal Ally",
+   "description": "Heal the most wounded ally nearby.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "when",
+      "kind": "bool",
+      "label": "when",
+      "optional": true
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "heal",
+   "locked": false
+  },
+  {
+   "type": "split",
+   "category": "action",
+   "label": "Split",
+   "description": "Divide into two units sharing HP.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "when",
+      "kind": "bool",
+      "label": "when",
+      "optional": true
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "split",
+   "locked": false
+  },
+  {
+   "type": "shield",
+   "category": "action",
+   "label": "Project Shield",
+   "description": "Shield self and nearby allies.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "when",
+      "kind": "bool",
+      "label": "when",
+      "optional": true
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "shield",
+   "locked": false
+  },
+  {
+   "type": "emp",
+   "category": "action",
+   "label": "EMP Pulse",
+   "description": "Disable towers in radius.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "when",
+      "kind": "bool",
+      "label": "when",
+      "optional": true
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "emp",
+   "locked": false
+  },
+  {
+   "type": "adapt",
+   "category": "action",
+   "label": "Adapt",
+   "description": "Shift resistance toward last damage type.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "when",
+      "kind": "bool",
+      "label": "when",
+      "optional": true
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "adapt",
+   "locked": false
+  },
+  {
+   "type": "sprint",
+   "category": "action",
+   "label": "Sprint",
+   "description": "Burst of speed at a small HP cost.",
+   "params": [],
+   "inputs": {
+    "list": [
+     {
+      "id": "when",
+      "kind": "bool",
+      "label": "when",
+      "optional": true
+     }
+    ]
+   },
+   "outputs": [
+    {
+     "id": "out",
+     "kind": "action",
+     "label": "branch"
+    }
+   ],
+   "ability": "sprint",
+   "locked": false
+  }
+ ]
+}

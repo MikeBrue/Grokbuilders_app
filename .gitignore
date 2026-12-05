@@ -1,0 +1,27 @@
+# Secrets and local env
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets/
+
+# Dependencies and generated output
+node_modules/
+dist/
+build/
+out/
+coverage/
+target/
+.godot/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Logs and scratch
+*.log
+scratch/

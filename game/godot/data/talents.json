@@ -1,0 +1,926 @@
+{
+ "trees": {
+  "biological": [
+   {
+    "id": "bio_hide",
+    "race": "biological",
+    "name": "Thick Hide",
+    "description": "+8% max HP per rank.",
+    "col": 0,
+    "row": 0,
+    "maxRank": 3,
+    "cost": [
+     5,
+     10,
+     15
+    ],
+    "requires": [],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "maxHp",
+      "op": "mul",
+      "perRank": 0.08
+     }
+    ]
+   },
+   {
+    "id": "bio_pools",
+    "race": "biological",
+    "name": "Spawning Pools",
+    "description": "+15 starting budget per rank.",
+    "col": 2,
+    "row": 0,
+    "maxRank": 2,
+    "cost": [
+     6,
+     12
+    ],
+    "requires": [],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "startBudget",
+      "op": "add",
+      "perRank": 15
+     }
+    ]
+   },
+   {
+    "id": "bio_mitosis",
+    "race": "biological",
+    "name": "Rapid Mitosis",
+    "description": "+1 HP regen/s per rank.",
+    "col": 0,
+    "row": 1,
+    "maxRank": 3,
+    "cost": [
+     8,
+     12,
+     16
+    ],
+    "requires": [
+     {
+      "id": "bio_hide",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "hpRegen",
+      "op": "add",
+      "perRank": 1
+     }
+    ]
+   },
+   {
+    "id": "bio_chitin",
+    "race": "biological",
+    "name": "Chitin Carapace",
+    "description": "+8% thermal resistance per rank.",
+    "col": 1,
+    "row": 1,
+    "maxRank": 3,
+    "cost": [
+     8,
+     12,
+     16
+    ],
+    "requires": [
+     {
+      "id": "bio_hide",
+      "rank": 2
+     }
+    ],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "resistThermal",
+      "op": "add",
+      "perRank": 0.08
+     }
+    ]
+   },
+   {
+    "id": "bio_adrenal",
+    "race": "biological",
+    "name": "Adrenal Glands",
+    "description": "+6% speed per rank.",
+    "col": 2,
+    "row": 1,
+    "maxRank": 2,
+    "cost": [
+     8,
+     14
+    ],
+    "requires": [
+     {
+      "id": "bio_pools",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "speed",
+      "op": "mul",
+      "perRank": 0.06
+     }
+    ]
+   },
+   {
+    "id": "bio_brood",
+    "race": "biological",
+    "name": "Brood Gestation",
+    "description": "Unlocks the Broodmother for every bio run.",
+    "col": 3,
+    "row": 1,
+    "maxRank": 1,
+    "cost": [
+     20
+    ],
+    "requires": [
+     {
+      "id": "bio_pools",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "unlockUnit",
+      "unitType": "broodmother"
+     }
+    ]
+   },
+   {
+    "id": "bio_fission",
+    "race": "biological",
+    "name": "Fission Sacs",
+    "description": "+12% chance per rank that a dying unit bursts into a Swarmling.",
+    "col": 0,
+    "row": 2,
+    "maxRank": 3,
+    "cost": [
+     12,
+     16,
+     22
+    ],
+    "requires": [
+     {
+      "id": "bio_mitosis",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "deathSplitChance",
+      "op": "add",
+      "perRank": 0.12
+     }
+    ]
+   },
+   {
+    "id": "bio_acid",
+    "race": "biological",
+    "name": "Acid Blood",
+    "description": "+10% damage per rank.",
+    "col": 1,
+    "row": 2,
+    "maxRank": 3,
+    "cost": [
+     10,
+     15,
+     20
+    ],
+    "requires": [
+     {
+      "id": "bio_chitin",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "damage",
+      "op": "mul",
+      "perRank": 0.1
+     }
+    ]
+   },
+   {
+    "id": "bio_instinct",
+    "race": "biological",
+    "name": "Pack Instinct",
+    "description": "Unlocks gambit nodes: Ally HP <, Allies ≥ N.",
+    "col": 2,
+    "row": 2,
+    "maxRank": 1,
+    "cost": [
+     14
+    ],
+    "requires": [
+     {
+      "id": "bio_adrenal",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "unlockNode",
+      "nodeTypes": [
+       "allyHpBelow",
+       "alliesAtLeast"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bio_ganglia",
+    "race": "biological",
+    "name": "Neural Ganglia",
+    "description": "+1 gambit action slot per rank.",
+    "col": 2,
+    "row": 3,
+    "maxRank": 2,
+    "cost": [
+     15,
+     25
+    ],
+    "requires": [
+     {
+      "id": "bio_instinct",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "gambitSlots",
+      "op": "add",
+      "perRank": 1
+     }
+    ]
+   },
+   {
+    "id": "bio_hive",
+    "race": "biological",
+    "name": "Hive Mind",
+    "description": "Unlocks OR / NOT nodes and +10% Biomass gain.",
+    "col": 1,
+    "row": 4,
+    "maxRank": 1,
+    "cost": [
+     30
+    ],
+    "requires": [
+     {
+      "id": "bio_ganglia",
+      "rank": 1
+     },
+     {
+      "id": "bio_fission",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "unlockNode",
+      "nodeTypes": [
+       "or",
+       "not"
+      ]
+     },
+     {
+      "kind": "mod",
+      "stat": "essenceGain",
+      "op": "mul",
+      "perRank": 0.1
+     }
+    ]
+   }
+  ],
+  "adaptable": [
+   {
+    "id": "ad_plastic",
+    "race": "adaptable",
+    "name": "Plasticity",
+    "description": "+25% adaptation speed per rank.",
+    "col": 0,
+    "row": 0,
+    "maxRank": 3,
+    "cost": [
+     5,
+     10,
+     15
+    ],
+    "requires": [],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "adaptSpeed",
+      "op": "mul",
+      "perRank": 0.25
+     }
+    ]
+   },
+   {
+    "id": "ad_tissue",
+    "race": "adaptable",
+    "name": "Dense Tissue",
+    "description": "+6% max HP per rank.",
+    "col": 2,
+    "row": 0,
+    "maxRank": 3,
+    "cost": [
+     5,
+     10,
+     15
+    ],
+    "requires": [],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "maxHp",
+      "op": "mul",
+      "perRank": 0.06
+     }
+    ]
+   },
+   {
+    "id": "ad_bank",
+    "race": "adaptable",
+    "name": "Gene Bank",
+    "description": "+15 starting budget per rank.",
+    "col": 3,
+    "row": 0,
+    "maxRank": 2,
+    "cost": [
+     6,
+     12
+    ],
+    "requires": [],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "startBudget",
+      "op": "add",
+      "perRank": 15
+     }
+    ]
+   },
+   {
+    "id": "ad_sense",
+    "race": "adaptable",
+    "name": "Threat Sense",
+    "description": "Unlocks gambit nodes: Towers ≥ N, Near exit.",
+    "col": 0,
+    "row": 1,
+    "maxRank": 1,
+    "cost": [
+     12
+    ],
+    "requires": [
+     {
+      "id": "ad_plastic",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "unlockNode",
+      "nodeTypes": [
+       "towersAtLeast",
+       "nearExit"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ad_memory",
+    "race": "adaptable",
+    "name": "Immune Memory",
+    "description": "+10% max adaptation resistance per rank.",
+    "col": 1,
+    "row": 1,
+    "maxRank": 2,
+    "cost": [
+     10,
+     16
+    ],
+    "requires": [
+     {
+      "id": "ad_plastic",
+      "rank": 2
+     }
+    ],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "adaptCap",
+      "op": "add",
+      "perRank": 0.1
+     }
+    ]
+   },
+   {
+    "id": "ad_spectrum",
+    "race": "adaptable",
+    "name": "Broad Spectrum",
+    "description": "+5% to all resistances per rank.",
+    "col": 2,
+    "row": 1,
+    "maxRank": 3,
+    "cost": [
+     10,
+     15,
+     20
+    ],
+    "requires": [
+     {
+      "id": "ad_tissue",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "resistAll",
+      "op": "add",
+      "perRank": 0.05
+     }
+    ]
+   },
+   {
+    "id": "ad_chimera",
+    "race": "adaptable",
+    "name": "Chimeric Splice",
+    "description": "Unlocks the Chimera for every adaptable run.",
+    "col": 3,
+    "row": 1,
+    "maxRank": 1,
+    "cost": [
+     20
+    ],
+    "requires": [
+     {
+      "id": "ad_bank",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "unlockUnit",
+      "unitType": "chimera"
+     }
+    ]
+   },
+   {
+    "id": "ad_cortex",
+    "race": "adaptable",
+    "name": "Distributed Cortex",
+    "description": "+1 gambit action slot per rank.",
+    "col": 0,
+    "row": 2,
+    "maxRank": 2,
+    "cost": [
+     15,
+     25
+    ],
+    "requires": [
+     {
+      "id": "ad_sense",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "gambitSlots",
+      "op": "add",
+      "perRank": 1
+     }
+    ]
+   },
+   {
+    "id": "ad_mitosis",
+    "race": "adaptable",
+    "name": "Fast Mitosis",
+    "description": "+12% ability cooldown rate per rank.",
+    "col": 2,
+    "row": 2,
+    "maxRank": 2,
+    "cost": [
+     12,
+     18
+    ],
+    "requires": [
+     {
+      "id": "ad_spectrum",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "cooldownRate",
+      "op": "mul",
+      "perRank": 0.12
+     }
+    ]
+   },
+   {
+    "id": "ad_symbiosis",
+    "race": "adaptable",
+    "name": "Symbiosis",
+    "description": "+20% heal power per rank.",
+    "col": 3,
+    "row": 2,
+    "maxRank": 2,
+    "cost": [
+     10,
+     15
+    ],
+    "requires": [
+     {
+      "id": "ad_chimera",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "healPower",
+      "op": "mul",
+      "perRank": 0.2
+     }
+    ]
+   },
+   {
+    "id": "ad_genome",
+    "race": "adaptable",
+    "name": "Recursive Genome",
+    "description": "Unlocks OR / NOT / Chance nodes and +10% Genes gain.",
+    "col": 1,
+    "row": 3,
+    "maxRank": 1,
+    "cost": [
+     30
+    ],
+    "requires": [
+     {
+      "id": "ad_cortex",
+      "rank": 1
+     },
+     {
+      "id": "ad_memory",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "unlockNode",
+      "nodeTypes": [
+       "or",
+       "not",
+       "chance"
+      ]
+     },
+     {
+      "kind": "mod",
+      "stat": "essenceGain",
+      "op": "mul",
+      "perRank": 0.1
+     }
+    ]
+   }
+  ],
+  "technological": [
+   {
+    "id": "te_plating",
+    "race": "technological",
+    "name": "Alloy Plating",
+    "description": "+8% max HP per rank.",
+    "col": 0,
+    "row": 0,
+    "maxRank": 3,
+    "cost": [
+     5,
+     10,
+     15
+    ],
+    "requires": [],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "maxHp",
+      "op": "mul",
+      "perRank": 0.08
+     }
+    ]
+   },
+   {
+    "id": "te_targeting",
+    "race": "technological",
+    "name": "Targeting Suite",
+    "description": "+10% damage per rank.",
+    "col": 2,
+    "row": 0,
+    "maxRank": 3,
+    "cost": [
+     6,
+     12,
+     18
+    ],
+    "requires": [],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "damage",
+      "op": "mul",
+      "perRank": 0.1
+     }
+    ]
+   },
+   {
+    "id": "te_procure",
+    "race": "technological",
+    "name": "Procurement",
+    "description": "+15 starting budget per rank.",
+    "col": 3,
+    "row": 0,
+    "maxRank": 2,
+    "cost": [
+     6,
+     12
+    ],
+    "requires": [],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "startBudget",
+      "op": "add",
+      "perRank": 15
+     }
+    ]
+   },
+   {
+    "id": "te_capacitor",
+    "race": "technological",
+    "name": "Capacitor Banks",
+    "description": "+15% shield strength per rank.",
+    "col": 0,
+    "row": 1,
+    "maxRank": 3,
+    "cost": [
+     8,
+     12,
+     16
+    ],
+    "requires": [
+     {
+      "id": "te_plating",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "shieldStrength",
+      "op": "mul",
+      "perRank": 0.15
+     }
+    ]
+   },
+   {
+    "id": "te_insulation",
+    "race": "technological",
+    "name": "Insulation",
+    "description": "+10% energy resistance per rank.",
+    "col": 1,
+    "row": 1,
+    "maxRank": 2,
+    "cost": [
+     8,
+     14
+    ],
+    "requires": [
+     {
+      "id": "te_plating",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "resistEnergy",
+      "op": "add",
+      "perRank": 0.1
+     }
+    ]
+   },
+   {
+    "id": "te_os",
+    "race": "technological",
+    "name": "Tactical OS",
+    "description": "Unlocks gambit nodes: Towers ≥ N, Retreat, Hold.",
+    "col": 2,
+    "row": 1,
+    "maxRank": 1,
+    "cost": [
+     12
+    ],
+    "requires": [
+     {
+      "id": "te_targeting",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "unlockNode",
+      "nodeTypes": [
+       "towersAtLeast",
+       "retreat",
+       "hold"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "te_disruptor",
+    "race": "technological",
+    "name": "Disruptor Schematics",
+    "description": "Unlocks the Disruptor for every tech run.",
+    "col": 3,
+    "row": 1,
+    "maxRank": 1,
+    "cost": [
+     20
+    ],
+    "requires": [
+     {
+      "id": "te_procure",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "unlockUnit",
+      "unitType": "disruptor"
+     }
+    ]
+   },
+   {
+    "id": "te_coils",
+    "race": "technological",
+    "name": "Overcharged Coils",
+    "description": "+0.5 s EMP duration per rank.",
+    "col": 3,
+    "row": 2,
+    "maxRank": 3,
+    "cost": [
+     10,
+     15,
+     20
+    ],
+    "requires": [
+     {
+      "id": "te_disruptor",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "empDuration",
+      "op": "add",
+      "perRank": 0.5
+     }
+    ]
+   },
+   {
+    "id": "te_cpu",
+    "race": "technological",
+    "name": "Coprocessor",
+    "description": "+1 gambit action slot per rank.",
+    "col": 2,
+    "row": 2,
+    "maxRank": 2,
+    "cost": [
+     15,
+     25
+    ],
+    "requires": [
+     {
+      "id": "te_os",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "gambitSlots",
+      "op": "add",
+      "perRank": 1
+     }
+    ]
+   },
+   {
+    "id": "te_overclock",
+    "race": "technological",
+    "name": "Overclock",
+    "description": "+8% speed and attack rate per rank.",
+    "col": 0,
+    "row": 2,
+    "maxRank": 2,
+    "cost": [
+     12,
+     18
+    ],
+    "requires": [
+     {
+      "id": "te_capacitor",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "mod",
+      "stat": "speed",
+      "op": "mul",
+      "perRank": 0.08
+     },
+     {
+      "kind": "mod",
+      "stat": "attackRate",
+      "op": "mul",
+      "perRank": 0.08
+     }
+    ]
+   },
+   {
+    "id": "te_boolean",
+    "race": "technological",
+    "name": "Boolean Core",
+    "description": "Unlocks OR / NOT / Near exit nodes and +10% Data gain.",
+    "col": 1,
+    "row": 3,
+    "maxRank": 1,
+    "cost": [
+     30
+    ],
+    "requires": [
+     {
+      "id": "te_cpu",
+      "rank": 1
+     },
+     {
+      "id": "te_insulation",
+      "rank": 1
+     }
+    ],
+    "effects": [
+     {
+      "kind": "unlockNode",
+      "nodeTypes": [
+       "or",
+       "not",
+       "nearExit"
+      ]
+     },
+     {
+      "kind": "mod",
+      "stat": "essenceGain",
+      "op": "mul",
+      "perRank": 0.1
+     }
+    ]
+   }
+  ]
+ },
+ "baseGambitSlots": 4,
+ "statLabels": {
+  "maxHp": "Max HP",
+  "hpRegen": "HP regen/s",
+  "speed": "Speed",
+  "damage": "Damage",
+  "attackRate": "Attack rate",
+  "deathSplitChance": "Split-on-death chance",
+  "adaptSpeed": "Adaptation speed",
+  "adaptCap": "Adaptation cap",
+  "shieldStrength": "Shield strength",
+  "empDuration": "EMP duration (s)",
+  "healPower": "Heal power",
+  "cooldownRate": "Ability cooldown rate",
+  "resistAll": "All resistances",
+  "resistKinetic": "Kinetic resist",
+  "resistThermal": "Thermal resist",
+  "resistEnergy": "Energy resist",
+  "resistCold": "Cold resist",
+  "startBudget": "Starting budget",
+  "gambitSlots": "Gambit action slots",
+  "essenceGain": "Essence gain"
+ }
+}
